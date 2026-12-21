@@ -1,0 +1,50 @@
+test_raw_to_results_and_empty_positive_cohort (test_core.IntegrationTests.test_raw_to_results_and_empty_positive_cohort) ... ok
+test_exact_paired_test (test_core.MetricsTests.test_exact_paired_test) ... ok
+test_invalid_labels_and_targets (test_core.MetricsTests.test_invalid_labels_and_targets) ... ok
+test_known_recall_and_ndcg (test_core.MetricsTests.test_known_recall_and_ndcg) ... ok
+test_no_positives_is_unavailable (test_core.MetricsTests.test_no_positives_is_unavailable) ... ok
+test_perfect_ranking (test_core.MetricsTests.test_perfect_ranking) ... ok
+test_wilson_boundaries (test_core.MetricsTests.test_wilson_boundaries) ... ok
+test_workload_rounds_up_and_counts_from_one (test_core.MetricsTests.test_workload_rounds_up_and_counts_from_one) ... ok
+test_after_cutoff_and_wrong_labels (test_core.ValidationTests.test_after_cutoff_and_wrong_labels) ... ok
+test_bad_weights (test_core.ValidationTests.test_bad_weights) ... ok
+test_cutoff_is_inclusive_and_end_exclusive_after_day (test_core.ValidationTests.test_cutoff_is_inclusive_and_end_exclusive_after_day) ... ok
+test_duplicate_or_malformed_identifier (test_core.ValidationTests.test_duplicate_or_malformed_identifier) ... ok
+test_future_label_cannot_change_score_or_order (test_core.ValidationTests.test_future_label_cannot_change_score_or_order) ... ok
+test_manifest_detects_tampering (test_core.ValidationTests.test_manifest_detects_tampering) ... ok
+test_nan_infinity_out_of_range (test_core.ValidationTests.test_nan_infinity_out_of_range) ... ok
+test_paper_product_uses_probability (test_core.ValidationTests.test_paper_product_uses_probability) ... ok
+test_path_traversal (test_core.ValidationTests.test_path_traversal) ... ok
+test_tie_break_independent_of_input_order (test_core.ValidationTests.test_tie_break_independent_of_input_order) ... ok
+test_concrete_and_case (test_cpe_match.TestMatch.test_concrete_and_case) ... ok
+test_nonversioned_omitted_like_paper (test_cpe_match.TestMatch.test_nonversioned_omitted_like_paper) ... ok
+test_point_in_time (test_cpe_match.TestMatch.test_point_in_time) ... ok
+test_range_bounds (test_cpe_match.TestMatch.test_range_bounds) ... ok
+test_uri_and_fs (test_cpe_match.TestParse.test_uri_and_fs) ... ok
+test_version_order (test_cpe_match.TestParse.test_version_order) ... ok
+test_real_concrete_criteria_match_themselves (test_cpe_match.TestRealFeed.test_real_concrete_criteria_match_themselves) ... ok
+test_normalize (test_final.TestCvss.test_normalize) ... ok
+test_v2_spec_values (test_final.TestCvss.test_v2_spec_values) ... ok
+test_v3_spec_values (test_final.TestCvss.test_v3_spec_values) ... ok
+test_v4_requires_lookup (test_final.TestCvss.test_v4_requires_lookup) ... ok
+test_count_before_is_strict (test_final.TestEvidenceAndLabels.test_count_before_is_strict) ... ok
+test_month_cutoffs (test_final.TestEvidenceAndLabels.test_month_cutoffs) ... ok
+test_split_embargo (test_final.TestEvidenceAndLabels.test_split_embargo) ... ok
+test_bootstrap_centered (test_final.TestMetrics.test_bootstrap_centered) ... ok
+test_calibration_perfect (test_final.TestMetrics.test_calibration_perfect) ... ok
+test_holm_and_mcnemar (test_final.TestMetrics.test_holm_and_mcnemar) ... ok
+test_recall_ap_workload (test_final.TestMetrics.test_recall_ap_workload) ... ok
+test_tie_bounds (test_final.TestMetrics.test_tie_bounds) ... ok
+test_kev_flags_consistent (test_final.TestPanelNoLeakage.test_kev_flags_consistent) ... ok
+test_label_never_set_when_kev_before (test_final.TestPanelNoLeakage.test_label_never_set_when_kev_before) ... ok
+test_received_before_cutoff (test_final.TestPanelNoLeakage.test_received_before_cutoff) ... ok
+test_cvss_uses_only_past_events (test_final.TestReplay.test_cvss_uses_only_past_events) ... ok
+test_later_change_applied_only_after (test_final.TestReplay.test_later_change_applied_only_after) ... ok
+test_nvd_vector_preferred_after_analysis (test_final.TestReplay.test_nvd_vector_preferred_after_analysis) ... ok
+test_replay_calls_cutoff_before_event (test_final.TestReplay.test_replay_calls_cutoff_before_event) ... ok
+test_state_before_any_event_absent (test_final.TestReplay.test_state_before_any_event_absent) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 9.257s
+
+OK

@@ -1,0 +1,89 @@
+{
+  "weights": {
+    "CVSS_EPSS_W": {
+      "w_cvss": 0.0
+    },
+    "CVSS_EPSS_EXPL_W": {
+      "w_cvss": 0.1,
+      "w_epss": 0.8,
+      "w_expl": 0.1
+    }
+  },
+  "hyperparameters": {
+    "LR": {
+      "C": 0.01
+    },
+    "GBM": {
+      "learning_rate": 0.05,
+      "max_depth": 3,
+      "max_iter": 200
+    }
+  },
+  "tau_star_budget": 0.05,
+  "tau_star": {
+    "CVSS": 0.9800000000000001,
+    "EPSS": 0.006233333333333333,
+    "CVSSxEPSS": 0.004863966666666667,
+    "SH_TIERS": 1.0,
+    "CVSS_EPSS_W": 0.6966899999999999,
+    "CVSS_EPSS_EXPL_W": 0.6695733333333335,
+    "LR": 0.0011398498385810387,
+    "GBM": 0.001201456296327491,
+    "CVSS_SNAPSHOT": 0.93,
+    "MIDTERM_70_30_SNAPSHOT": 0.7790546666666667
+  },
+  "features": [
+    "cvss",
+    "has_cvss",
+    "cvss_v4",
+    "av_network",
+    "ac_low",
+    "pr_none",
+    "ui_none",
+    "cvss_nvd_source",
+    "epss",
+    "epss_pct",
+    "epss_delta",
+    "edb_before",
+    "msf_before",
+    "exploit_ref",
+    "age_days",
+    "n_refs",
+    "nvd_analyzed"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "negative_sampling_rate": 0.2,
+  "train_cutoffs": [
+    "2025-02-01",
+    "2025-03-01",
+    "2025-04-01",
+    "2025-05-01",
+    "2025-06-01",
+    "2025-07-01",
+    "2025-08-01",
+    "2025-09-01",
+    "2025-10-01"
+  ],
+  "validation_cutoffs": [
+    "2026-01-01",
+    "2026-02-01",
+    "2026-03-01"
+  ],
+  "test_cutoffs": [
+    "2026-06-01",
+    "2026-07-01",
+    "2026-08-01",
+    "2026-09-01"
+  ]
+}

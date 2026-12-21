@@ -1,0 +1,38 @@
+{
+  "status": "completed",
+  "started_at_utc": "2026-10-13T18:51:02.562665+00:00",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "os": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+  "logical_cpus": 12,
+  "config_sha256": "4fd7fe3422f5c88e21903f2429df592c41bd7e5008d8f91dd258ea14b74e134a",
+  "source_sha256": {
+    "core.py": "bfe83bacc9801a5bc5bdd3481ca7d63e89274edbf6c956fcf121665f3e197d84",
+    "demo.py": "b18850cbf5e1ebdd62d3b1a447cbe39bf05003211eda881f9a828847c19778fa",
+    "evaluate.py": "2665c963a523733f2ea108cfe4e679320b56978df4dd8ddc9dfe10975486727f",
+    "prepare_data.py": "71f17c2c40e0e296ea119e912e8debf1f4b89282142f686cdee26e706b96ce0a",
+    "run_pipeline.py": "650f2706e5a613c9f53226fcc49ab706bb6acc97e766d3289caa601487dfab9e"
+  },
+  "third_party_dependencies": [],
+  "stages": [
+    {
+      "name": "verify",
+      "seconds": 0.967653299914673
+    },
+    {
+      "name": "tests",
+      "seconds": 0.2054459999781102
+    },
+    {
+      "name": "prepare",
+      "seconds": 24.109268700005487
+    },
+    {
+      "name": "evaluate",
+      "seconds": 47.266322900075465
+    }
+  ],
+  "elapsed_seconds": 72.56843280000612,
+  "peak_process_memory_bytes": 2766946304,
+  "memory_scope": "Peak resident working set of pipeline process; excludes test subprocess; not GPU memory"
+}

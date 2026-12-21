@@ -1,0 +1,23 @@
+test_raw_to_results_and_empty_positive_cohort (test_core.IntegrationTests.test_raw_to_results_and_empty_positive_cohort) ... ok
+test_exact_paired_test (test_core.MetricsTests.test_exact_paired_test) ... ok
+test_invalid_labels_and_targets (test_core.MetricsTests.test_invalid_labels_and_targets) ... ok
+test_known_recall_and_ndcg (test_core.MetricsTests.test_known_recall_and_ndcg) ... ok
+test_no_positives_is_unavailable (test_core.MetricsTests.test_no_positives_is_unavailable) ... ok
+test_perfect_ranking (test_core.MetricsTests.test_perfect_ranking) ... ok
+test_wilson_boundaries (test_core.MetricsTests.test_wilson_boundaries) ... ok
+test_workload_rounds_up_and_counts_from_one (test_core.MetricsTests.test_workload_rounds_up_and_counts_from_one) ... ok
+test_after_cutoff_and_wrong_labels (test_core.ValidationTests.test_after_cutoff_and_wrong_labels) ... ok
+test_bad_weights (test_core.ValidationTests.test_bad_weights) ... ok
+test_cutoff_is_inclusive_and_end_exclusive_after_day (test_core.ValidationTests.test_cutoff_is_inclusive_and_end_exclusive_after_day) ... ok
+test_duplicate_or_malformed_identifier (test_core.ValidationTests.test_duplicate_or_malformed_identifier) ... ok
+test_future_label_cannot_change_score_or_order (test_core.ValidationTests.test_future_label_cannot_change_score_or_order) ... ok
+test_manifest_detects_tampering (test_core.ValidationTests.test_manifest_detects_tampering) ... ok
+test_nan_infinity_out_of_range (test_core.ValidationTests.test_nan_infinity_out_of_range) ... ok
+test_paper_product_uses_probability (test_core.ValidationTests.test_paper_product_uses_probability) ... ok
+test_path_traversal (test_core.ValidationTests.test_path_traversal) ... ok
+test_tie_break_independent_of_input_order (test_core.ValidationTests.test_tie_break_independent_of_input_order) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.043s
+
+OK

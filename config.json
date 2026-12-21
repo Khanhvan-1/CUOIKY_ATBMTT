@@ -1,0 +1,95 @@
+{
+  "project": "DT137 - CVE Prioritization using CVSS + EPSS + CISA KEV",
+  "cutoff_date": "2026-06-17",
+  "evaluation_end_date": "2026-09-24",
+  "candidate_dataset": {
+    "file": "experiments/final_run/candidates.csv",
+    "candidate_count": 68286,
+    "future_kev_count": 24,
+    "historical_kev_count": 254,
+    "cvss_modified_after_cutoff_count": 11331
+  },
+  "ranking": {
+    "k_values": [
+      10,
+      25,
+      50,
+      100
+    ],
+    "seeds": [
+      42,
+      123,
+      2026
+    ],
+    "policies": {
+      "CVSS": {
+        "cvss_weight": 1.0,
+        "epss_weight": 0.0,
+        "kev_weight": 0.0
+      },
+      "CVSS_EPSS": {
+        "cvss_weight": 0.7,
+        "epss_weight": 0.3,
+        "kev_weight": 0.0
+      },
+      "CVSS_EPSS_KEV": {
+        "cvss_weight": 0.5,
+        "epss_weight": 0.3,
+        "kev_weight": 0.2
+      }
+    }
+  },
+  "weight_sensitivity": {
+    "variants": {
+      "CVSS_EPSS_70_30": {
+        "cvss_weight": 0.7,
+        "epss_weight": 0.3
+      },
+      "CVSS_EPSS_50_50": {
+        "cvss_weight": 0.5,
+        "epss_weight": 0.5
+      },
+      "CVSS_EPSS_30_70": {
+        "cvss_weight": 0.3,
+        "epss_weight": 0.7
+      }
+    }
+  },
+  "metrics": {
+    "recall_at_k": true,
+    "ndcg_at_k": true,
+    "workload_at_50_percent_recall": true,
+    "error_analysis": true,
+    "rank_migration": true
+  },
+  "notes": [
+    "Weights are experimental configurations of the project, not official CVSS, EPSS, or CISA weights.",
+    "future_kev is used only as the retrospective evaluation label.",
+    "cvss_modified_after_cutoff is retained as a limitation flag rather than removing the records from the main dataset.",
+    "EPSS uses the historical snapshot dated 2026-06-17.",
+    "Canonical entry point: src/run_pipeline.py. Legacy code and intermediate artifacts are backed up in archive/."
+  ],
+  "sources": {
+    "nvd": [
+      "data/nvd/raw/nvdcve-2.0-2025.json",
+      "data/nvd/raw/nvdcve-2.0-2026.json"
+    ],
+    "epss": "data/epss/historical/epss_scores-2026-06-17.csv.gz",
+    "kev": "data/kev/raw/known_exploited_vulnerabilities.csv"
+  },
+  "additional_policies": {
+    "EPSS_ONLY": {
+      "cvss_weight": 0,
+      "epss_weight": 1,
+      "kev_weight": 0
+    },
+    "CVSS_EPSS_625_375": {
+      "cvss_weight": 0.625,
+      "epss_weight": 0.375,
+      "kev_weight": 0
+    },
+    "CVSS_X_EPSS": {
+      "kind": "cvss_times_epss_probability"
+    }
+  }
+}

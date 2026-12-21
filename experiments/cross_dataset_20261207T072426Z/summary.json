@@ -1,0 +1,42 @@
+{
+  "official_run": "experiments/final_20261206T061148Z",
+  "bootstrap_resamples": 2000,
+  "frozen_from": "results/frozen_params.json (nothing tuned on D2-D5)",
+  "d1_reproduces_official_recall5": {
+    "CVSS": [
+      0.407564,
+      0.407564
+    ],
+    "EPSS": [
+      0.323077,
+      0.323077
+    ],
+    "CVSSxEPSS": [
+      0.361923,
+      0.361923
+    ],
+    "SH_TIERS": [
+      0.350897,
+      0.350897
+    ],
+    "CVSS_EPSS_EXPL_W": [
+      0.332692,
+      0.332692
+    ],
+    "LR": [
+      0.479359,
+      0.479359
+    ],
+    "GBM": [
+      0.508205,
+      0.508205
+    ]
+  },
+  "exploitdb_max_date": "2026-11-11",
+  "d5_cutoffs": [
+    "2026-06-01",
+    "2026-07-01",
+    "2026-08-01"
+  ],
+  "seconds": 368.2
+}

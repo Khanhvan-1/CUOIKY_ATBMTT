@@ -1,0 +1,2705 @@
+{
+ "files": {
+  "nvd_history/history_20250101_20250429_0000000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-01-01T00%3A00%3A00.000&changeEndDate=2025-04-29T23%3A59%3A59.999&resultsPerPage=5000&startIndex=0",
+   "date_utc": "2026-12-05T06:23:25Z",
+   "downloaded_utc": "2026-12-05T06:23:25Z"
+  },
+  "nvd_history/history_20250101_20250429_0005000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-01-01T00%3A00%3A00.000&changeEndDate=2025-04-29T23%3A59%3A59.999&resultsPerPage=5000&startIndex=5000",
+   "date_utc": "2026-12-05T06:23:41Z",
+   "downloaded_utc": "2026-12-05T06:23:41Z"
+  },
+  "nvd_history/history_20250101_20250429_0010000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-01-01T00%3A00%3A00.000&changeEndDate=2025-04-29T23%3A59%3A59.999&resultsPerPage=5000&startIndex=10000",
+   "date_utc": "2026-12-05T06:23:52Z",
+   "downloaded_utc": "2026-12-05T06:23:52Z"
+  },
+  "nvd_history/history_20250101_20250429_0015000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-01-01T00%3A00%3A00.000&changeEndDate=2025-04-29T23%3A59%3A59.999&resultsPerPage=5000&startIndex=15000",
+   "date_utc": "2026-12-05T06:24:02Z",
+   "downloaded_utc": "2026-12-05T06:24:02Z"
+  },
+  "nvd_history/history_20250101_20250429_0020000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-01-01T00%3A00%3A00.000&changeEndDate=2025-04-29T23%3A59%3A59.999&resultsPerPage=5000&startIndex=20000",
+   "date_utc": "2026-12-05T06:24:12Z",
+   "downloaded_utc": "2026-12-05T06:24:12Z"
+  },
+  "nvd_history/history_20250101_20250429_0025000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-01-01T00%3A00%3A00.000&changeEndDate=2025-04-29T23%3A59%3A59.999&resultsPerPage=5000&startIndex=25000",
+   "date_utc": "2026-12-05T06:24:26Z",
+   "downloaded_utc": "2026-12-05T06:24:26Z"
+  },
+  "nvd_history/history_20250101_20250429_0030000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-01-01T00%3A00%3A00.000&changeEndDate=2025-04-29T23%3A59%3A59.999&resultsPerPage=5000&startIndex=30000",
+   "date_utc": "2026-12-05T06:24:40Z",
+   "downloaded_utc": "2026-12-05T06:24:40Z"
+  },
+  "nvd_history/history_20250101_20250429_0035000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-01-01T00%3A00%3A00.000&changeEndDate=2025-04-29T23%3A59%3A59.999&resultsPerPage=5000&startIndex=35000",
+   "date_utc": "2026-12-05T06:24:51Z",
+   "downloaded_utc": "2026-12-05T06:24:51Z"
+  },
+  "nvd_history/history_20250101_20250429_0040000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-01-01T00%3A00%3A00.000&changeEndDate=2025-04-29T23%3A59%3A59.999&resultsPerPage=5000&startIndex=40000",
+   "date_utc": "2026-12-05T06:25:01Z",
+   "downloaded_utc": "2026-12-05T06:25:01Z"
+  },
+  "nvd_history/history_20250101_20250429_0045000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-01-01T00%3A00%3A00.000&changeEndDate=2025-04-29T23%3A59%3A59.999&resultsPerPage=5000&startIndex=45000",
+   "date_utc": "2026-12-05T06:25:12Z",
+   "downloaded_utc": "2026-12-05T06:25:12Z"
+  },
+  "nvd_history/history_20250101_20250429_0050000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-01-01T00%3A00%3A00.000&changeEndDate=2025-04-29T23%3A59%3A59.999&resultsPerPage=5000&startIndex=50000",
+   "date_utc": "2026-12-05T06:25:23Z",
+   "downloaded_utc": "2026-12-05T06:25:23Z"
+  },
+  "nvd_history/history_20250430_20250826_0000000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-04-30T00%3A00%3A00.000&changeEndDate=2025-08-26T23%3A59%3A59.999&resultsPerPage=5000&startIndex=0",
+   "date_utc": "2026-12-05T06:25:56Z",
+   "downloaded_utc": "2026-12-05T06:25:56Z"
+  },
+  "nvd_history/history_20250430_20250826_0005000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-04-30T00%3A00%3A00.000&changeEndDate=2025-08-26T23%3A59%3A59.999&resultsPerPage=5000&startIndex=5000",
+   "date_utc": "2026-12-05T06:26:24Z",
+   "downloaded_utc": "2026-12-05T06:26:24Z"
+  },
+  "nvd_history/history_20250430_20250826_0010000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-04-30T00%3A00%3A00.000&changeEndDate=2025-08-26T23%3A59%3A59.999&resultsPerPage=5000&startIndex=10000",
+   "date_utc": "2026-12-05T06:26:44Z",
+   "downloaded_utc": "2026-12-05T06:26:44Z"
+  },
+  "nvd_history/history_20250430_20250826_0015000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-04-30T00%3A00%3A00.000&changeEndDate=2025-08-26T23%3A59%3A59.999&resultsPerPage=5000&startIndex=15000",
+   "date_utc": "2026-12-05T06:27:04Z",
+   "downloaded_utc": "2026-12-05T06:27:04Z"
+  },
+  "nvd_history/history_20250430_20250826_0020000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-04-30T00%3A00%3A00.000&changeEndDate=2025-08-26T23%3A59%3A59.999&resultsPerPage=5000&startIndex=20000",
+   "date_utc": "2026-12-05T06:27:25Z",
+   "downloaded_utc": "2026-12-05T06:27:25Z"
+  },
+  "nvd_history/history_20250430_20250826_0025000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-04-30T00%3A00%3A00.000&changeEndDate=2025-08-26T23%3A59%3A59.999&resultsPerPage=5000&startIndex=25000",
+   "date_utc": "2026-12-05T06:27:38Z",
+   "downloaded_utc": "2026-12-05T06:27:38Z"
+  },
+  "nvd_history/history_20250430_20250826_0030000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-04-30T00%3A00%3A00.000&changeEndDate=2025-08-26T23%3A59%3A59.999&resultsPerPage=5000&startIndex=30000",
+   "date_utc": "2026-12-05T06:27:49Z",
+   "downloaded_utc": "2026-12-05T06:27:49Z"
+  },
+  "nvd_history/history_20250430_20250826_0035000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-04-30T00%3A00%3A00.000&changeEndDate=2025-08-26T23%3A59%3A59.999&resultsPerPage=5000&startIndex=35000",
+   "date_utc": "2026-12-05T06:28:00Z",
+   "downloaded_utc": "2026-12-05T06:28:00Z"
+  },
+  "nvd_history/history_20250430_20250826_0040000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-04-30T00%3A00%3A00.000&changeEndDate=2025-08-26T23%3A59%3A59.999&resultsPerPage=5000&startIndex=40000",
+   "date_utc": "2026-12-05T06:28:15Z",
+   "downloaded_utc": "2026-12-05T06:28:15Z"
+  },
+  "nvd_history/history_20250430_20250826_0045000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-04-30T00%3A00%3A00.000&changeEndDate=2025-08-26T23%3A59%3A59.999&resultsPerPage=5000&startIndex=45000",
+   "date_utc": "2026-12-05T06:28:30Z",
+   "downloaded_utc": "2026-12-05T06:28:30Z"
+  },
+  "nvd_history/history_20250827_20251223_0000000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-08-27T00%3A00%3A00.000&changeEndDate=2025-12-23T23%3A59%3A59.999&resultsPerPage=5000&startIndex=0",
+   "date_utc": "2026-12-05T06:29:15Z",
+   "downloaded_utc": "2026-12-05T06:29:15Z"
+  },
+  "nvd_history/history_20250827_20251223_0005000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-08-27T00%3A00%3A00.000&changeEndDate=2025-12-23T23%3A59%3A59.999&resultsPerPage=5000&startIndex=5000",
+   "date_utc": "2026-12-05T06:29:48Z",
+   "downloaded_utc": "2026-12-05T06:29:48Z"
+  },
+  "nvd_history/history_20250827_20251223_0010000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-08-27T00%3A00%3A00.000&changeEndDate=2025-12-23T23%3A59%3A59.999&resultsPerPage=5000&startIndex=10000",
+   "date_utc": "2026-12-05T06:30:01Z",
+   "downloaded_utc": "2026-12-05T06:30:01Z"
+  },
+  "nvd_history/history_20250827_20251223_0015000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-08-27T00%3A00%3A00.000&changeEndDate=2025-12-23T23%3A59%3A59.999&resultsPerPage=5000&startIndex=15000",
+   "date_utc": "2026-12-05T06:30:25Z",
+   "downloaded_utc": "2026-12-05T06:30:25Z"
+  },
+  "nvd_history/history_20250827_20251223_0020000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-08-27T00%3A00%3A00.000&changeEndDate=2025-12-23T23%3A59%3A59.999&resultsPerPage=5000&startIndex=20000",
+   "date_utc": "2026-12-05T06:33:22Z",
+   "downloaded_utc": "2026-12-05T06:33:22Z"
+  },
+  "nvd_history/history_20250827_20251223_0025000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-08-27T00%3A00%3A00.000&changeEndDate=2025-12-23T23%3A59%3A59.999&resultsPerPage=5000&startIndex=25000",
+   "date_utc": "2026-12-05T06:33:37Z",
+   "downloaded_utc": "2026-12-05T06:33:37Z"
+  },
+  "nvd_history/history_20250827_20251223_0030000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-08-27T00%3A00%3A00.000&changeEndDate=2025-12-23T23%3A59%3A59.999&resultsPerPage=5000&startIndex=30000",
+   "date_utc": "2026-12-05T06:33:54Z",
+   "downloaded_utc": "2026-12-05T06:33:54Z"
+  },
+  "nvd_history/history_20250827_20251223_0035000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-08-27T00%3A00%3A00.000&changeEndDate=2025-12-23T23%3A59%3A59.999&resultsPerPage=5000&startIndex=35000",
+   "date_utc": "2026-12-05T06:34:17Z",
+   "downloaded_utc": "2026-12-05T06:34:17Z"
+  },
+  "nvd_history/history_20250827_20251223_0040000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-08-27T00%3A00%3A00.000&changeEndDate=2025-12-23T23%3A59%3A59.999&resultsPerPage=5000&startIndex=40000",
+   "date_utc": "2026-12-05T06:34:34Z",
+   "downloaded_utc": "2026-12-05T06:34:34Z"
+  },
+  "nvd_history/history_20250827_20251223_0045000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-08-27T00%3A00%3A00.000&changeEndDate=2025-12-23T23%3A59%3A59.999&resultsPerPage=5000&startIndex=45000",
+   "date_utc": "2026-12-05T06:34:55Z",
+   "downloaded_utc": "2026-12-05T06:34:55Z"
+  },
+  "nvd_history/history_20250827_20251223_0050000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-08-27T00%3A00%3A00.000&changeEndDate=2025-12-23T23%3A59%3A59.999&resultsPerPage=5000&startIndex=50000",
+   "date_utc": "2026-12-05T06:37:20Z",
+   "downloaded_utc": "2026-12-05T06:37:20Z"
+  },
+  "nvd_history/history_20250827_20251223_0055000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-08-27T00%3A00%3A00.000&changeEndDate=2025-12-23T23%3A59%3A59.999&resultsPerPage=5000&startIndex=55000",
+   "date_utc": "2026-12-05T06:38:34Z",
+   "downloaded_utc": "2026-12-05T06:38:34Z"
+  },
+  "nvd_history/history_20251224_20260421_0000000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-12-24T00%3A00%3A00.000&changeEndDate=2026-04-21T23%3A59%3A59.999&resultsPerPage=5000&startIndex=0",
+   "date_utc": "2026-12-05T06:39:04Z",
+   "downloaded_utc": "2026-12-05T06:39:04Z"
+  },
+  "nvd_history/history_20251224_20260421_0005000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-12-24T00%3A00%3A00.000&changeEndDate=2026-04-21T23%3A59%3A59.999&resultsPerPage=5000&startIndex=5000",
+   "date_utc": "2026-12-05T06:39:16Z",
+   "downloaded_utc": "2026-12-05T06:39:16Z"
+  },
+  "nvd_history/history_20251224_20260421_0010000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-12-24T00%3A00%3A00.000&changeEndDate=2026-04-21T23%3A59%3A59.999&resultsPerPage=5000&startIndex=10000",
+   "date_utc": "2026-12-05T06:39:44Z",
+   "downloaded_utc": "2026-12-05T06:39:44Z"
+  },
+  "nvd_history/history_20251224_20260421_0015000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-12-24T00%3A00%3A00.000&changeEndDate=2026-04-21T23%3A59%3A59.999&resultsPerPage=5000&startIndex=15000",
+   "date_utc": "2026-12-05T06:40:30Z",
+   "downloaded_utc": "2026-12-05T06:40:30Z"
+  },
+  "nvd_history/history_20251224_20260421_0020000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-12-24T00%3A00%3A00.000&changeEndDate=2026-04-21T23%3A59%3A59.999&resultsPerPage=5000&startIndex=20000",
+   "date_utc": "2026-12-05T06:40:44Z",
+   "downloaded_utc": "2026-12-05T06:40:44Z"
+  },
+  "nvd_history/history_20251224_20260421_0025000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-12-24T00%3A00%3A00.000&changeEndDate=2026-04-21T23%3A59%3A59.999&resultsPerPage=5000&startIndex=25000",
+   "date_utc": "2026-12-05T06:42:21Z",
+   "downloaded_utc": "2026-12-05T06:42:21Z"
+  },
+  "nvd_history/history_20251224_20260421_0030000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-12-24T00%3A00%3A00.000&changeEndDate=2026-04-21T23%3A59%3A59.999&resultsPerPage=5000&startIndex=30000",
+   "date_utc": "2026-12-05T06:42:48Z",
+   "downloaded_utc": "2026-12-05T06:42:48Z"
+  },
+  "nvd_history/history_20251224_20260421_0035000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-12-24T00%3A00%3A00.000&changeEndDate=2026-04-21T23%3A59%3A59.999&resultsPerPage=5000&startIndex=35000",
+   "date_utc": "2026-12-05T06:43:03Z",
+   "downloaded_utc": "2026-12-05T06:43:03Z"
+  },
+  "nvd_history/history_20251224_20260421_0040000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-12-24T00%3A00%3A00.000&changeEndDate=2026-04-21T23%3A59%3A59.999&resultsPerPage=5000&startIndex=40000",
+   "date_utc": "2026-12-05T06:43:30Z",
+   "downloaded_utc": "2026-12-05T06:43:30Z"
+  },
+  "nvd_history/history_20251224_20260421_0045000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-12-24T00%3A00%3A00.000&changeEndDate=2026-04-21T23%3A59%3A59.999&resultsPerPage=5000&startIndex=45000",
+   "date_utc": "2026-12-05T06:43:52Z",
+   "downloaded_utc": "2026-12-05T06:43:52Z"
+  },
+  "nvd_history/history_20251224_20260421_0050000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-12-24T00%3A00%3A00.000&changeEndDate=2026-04-21T23%3A59%3A59.999&resultsPerPage=5000&startIndex=50000",
+   "date_utc": "2026-12-05T06:44:26Z",
+   "downloaded_utc": "2026-12-05T06:44:26Z"
+  },
+  "nvd_history/history_20251224_20260421_0055000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-12-24T00%3A00%3A00.000&changeEndDate=2026-04-21T23%3A59%3A59.999&resultsPerPage=5000&startIndex=55000",
+   "date_utc": "2026-12-05T06:44:37Z",
+   "downloaded_utc": "2026-12-05T06:44:37Z"
+  },
+  "nvd_history/history_20251224_20260421_0060000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-12-24T00%3A00%3A00.000&changeEndDate=2026-04-21T23%3A59%3A59.999&resultsPerPage=5000&startIndex=60000",
+   "date_utc": "2026-12-05T06:44:46Z",
+   "downloaded_utc": "2026-12-05T06:44:46Z"
+  },
+  "nvd_history/history_20251224_20260421_0065000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-12-24T00%3A00%3A00.000&changeEndDate=2026-04-21T23%3A59%3A59.999&resultsPerPage=5000&startIndex=65000",
+   "date_utc": "2026-12-05T06:44:56Z",
+   "downloaded_utc": "2026-12-05T06:44:56Z"
+  },
+  "nvd_history/history_20251224_20260421_0070000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-12-24T00%3A00%3A00.000&changeEndDate=2026-04-21T23%3A59%3A59.999&resultsPerPage=5000&startIndex=70000",
+   "date_utc": "2026-12-05T06:45:06Z",
+   "downloaded_utc": "2026-12-05T06:45:06Z"
+  },
+  "nvd_history/history_20251224_20260421_0075000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-12-24T00%3A00%3A00.000&changeEndDate=2026-04-21T23%3A59%3A59.999&resultsPerPage=5000&startIndex=75000",
+   "date_utc": "2026-12-05T06:45:16Z",
+   "downloaded_utc": "2026-12-05T06:45:16Z"
+  },
+  "nvd_history/history_20251224_20260421_0080000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-12-24T00%3A00%3A00.000&changeEndDate=2026-04-21T23%3A59%3A59.999&resultsPerPage=5000&startIndex=80000",
+   "date_utc": "2026-12-05T06:45:26Z",
+   "downloaded_utc": "2026-12-05T06:45:26Z"
+  },
+  "nvd_history/history_20251224_20260421_0085000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2025-12-24T00%3A00%3A00.000&changeEndDate=2026-04-21T23%3A59%3A59.999&resultsPerPage=5000&startIndex=85000",
+   "date_utc": "2026-12-05T06:45:36Z",
+   "downloaded_utc": "2026-12-05T06:45:36Z"
+  },
+  "nvd_history/history_20260422_20260818_0000000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=0",
+   "date_utc": "2026-12-05T06:46:11Z",
+   "downloaded_utc": "2026-12-05T06:46:11Z"
+  },
+  "nvd_history/history_20260422_20260818_0005000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=5000",
+   "date_utc": "2026-12-05T06:46:30Z",
+   "downloaded_utc": "2026-12-05T06:46:30Z"
+  },
+  "nvd_history/history_20260422_20260818_0010000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=10000",
+   "date_utc": "2026-12-05T06:46:46Z",
+   "downloaded_utc": "2026-12-05T06:46:46Z"
+  },
+  "nvd_history/history_20260422_20260818_0015000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=15000",
+   "date_utc": "2026-12-05T06:47:08Z",
+   "downloaded_utc": "2026-12-05T06:47:08Z"
+  },
+  "nvd_history/history_20260422_20260818_0020000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=20000",
+   "date_utc": "2026-12-05T06:47:25Z",
+   "downloaded_utc": "2026-12-05T06:47:25Z"
+  },
+  "nvd_history/history_20260422_20260818_0025000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=25000",
+   "date_utc": "2026-12-05T06:47:43Z",
+   "downloaded_utc": "2026-12-05T06:47:43Z"
+  },
+  "nvd_history/history_20260422_20260818_0030000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=30000",
+   "date_utc": "2026-12-05T06:48:01Z",
+   "downloaded_utc": "2026-12-05T06:48:01Z"
+  },
+  "nvd_history/history_20260422_20260818_0035000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=35000",
+   "date_utc": "2026-12-05T06:48:21Z",
+   "downloaded_utc": "2026-12-05T06:48:21Z"
+  },
+  "nvd_history/history_20260422_20260818_0040000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=40000",
+   "date_utc": "2026-12-05T06:51:27Z",
+   "downloaded_utc": "2026-12-05T06:51:27Z"
+  },
+  "nvd_history/history_20260422_20260818_0045000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=45000",
+   "date_utc": "2026-12-05T06:51:55Z",
+   "downloaded_utc": "2026-12-05T06:51:55Z"
+  },
+  "nvd_history/history_20260422_20260818_0050000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=50000",
+   "date_utc": "2026-12-05T06:52:12Z",
+   "downloaded_utc": "2026-12-05T06:52:12Z"
+  },
+  "nvd_history/history_20260422_20260818_0055000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=55000",
+   "date_utc": "2026-12-05T06:52:24Z",
+   "downloaded_utc": "2026-12-05T06:52:24Z"
+  },
+  "nvd_history/history_20260422_20260818_0060000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=60000",
+   "date_utc": "2026-12-05T06:52:35Z",
+   "downloaded_utc": "2026-12-05T06:52:35Z"
+  },
+  "nvd_history/history_20260422_20260818_0065000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=65000",
+   "date_utc": "2026-12-05T06:52:47Z",
+   "downloaded_utc": "2026-12-05T06:52:47Z"
+  },
+  "nvd_history/history_20260422_20260818_0070000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=70000",
+   "date_utc": "2026-12-05T06:52:59Z",
+   "downloaded_utc": "2026-12-05T06:52:59Z"
+  },
+  "nvd_history/history_20260422_20260818_0075000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=75000",
+   "date_utc": "2026-12-05T06:53:13Z",
+   "downloaded_utc": "2026-12-05T06:53:13Z"
+  },
+  "nvd_history/history_20260422_20260818_0080000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=80000",
+   "date_utc": "2026-12-05T06:53:25Z",
+   "downloaded_utc": "2026-12-05T06:53:25Z"
+  },
+  "nvd_history/history_20260422_20260818_0085000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=85000",
+   "date_utc": "2026-12-05T06:53:38Z",
+   "downloaded_utc": "2026-12-05T06:53:38Z"
+  },
+  "nvd_history/history_20260422_20260818_0090000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=90000",
+   "date_utc": "2026-12-05T06:53:48Z",
+   "downloaded_utc": "2026-12-05T06:53:48Z"
+  },
+  "nvd_history/history_20260422_20260818_0095000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=95000",
+   "date_utc": "2026-12-05T06:53:59Z",
+   "downloaded_utc": "2026-12-05T06:53:59Z"
+  },
+  "nvd_history/history_20260422_20260818_0100000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=100000",
+   "date_utc": "2026-12-05T06:54:11Z",
+   "downloaded_utc": "2026-12-05T06:54:11Z"
+  },
+  "nvd_history/history_20260422_20260818_0105000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=105000",
+   "date_utc": "2026-12-05T06:54:24Z",
+   "downloaded_utc": "2026-12-05T06:54:24Z"
+  },
+  "nvd_history/history_20260422_20260818_0110000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=110000",
+   "date_utc": "2026-12-05T06:54:37Z",
+   "downloaded_utc": "2026-12-05T06:54:37Z"
+  },
+  "nvd_history/history_20260422_20260818_0115000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=115000",
+   "date_utc": "2026-12-05T06:54:52Z",
+   "downloaded_utc": "2026-12-05T06:54:52Z"
+  },
+  "nvd_history/history_20260422_20260818_0120000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=120000",
+   "date_utc": "2026-12-05T06:55:03Z",
+   "downloaded_utc": "2026-12-05T06:55:03Z"
+  },
+  "nvd_history/history_20260422_20260818_0125000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=125000",
+   "date_utc": "2026-12-05T06:55:18Z",
+   "downloaded_utc": "2026-12-05T06:55:18Z"
+  },
+  "nvd_history/history_20260422_20260818_0130000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=130000",
+   "date_utc": "2026-12-05T06:55:29Z",
+   "downloaded_utc": "2026-12-05T06:55:29Z"
+  },
+  "nvd_history/history_20260422_20260818_0135000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=135000",
+   "date_utc": "2026-12-05T06:55:42Z",
+   "downloaded_utc": "2026-12-05T06:55:42Z"
+  },
+  "nvd_history/history_20260422_20260818_0140000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=140000",
+   "date_utc": "2026-12-05T06:55:53Z",
+   "downloaded_utc": "2026-12-05T06:55:53Z"
+  },
+  "nvd_history/history_20260422_20260818_0145000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=145000",
+   "date_utc": "2026-12-05T06:56:04Z",
+   "downloaded_utc": "2026-12-05T06:56:04Z"
+  },
+  "nvd_history/history_20260422_20260818_0150000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=150000",
+   "date_utc": "2026-12-05T06:56:15Z",
+   "downloaded_utc": "2026-12-05T06:56:15Z"
+  },
+  "nvd_history/history_20260422_20260818_0155000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=155000",
+   "date_utc": "2026-12-05T06:56:47Z",
+   "downloaded_utc": "2026-12-05T06:56:47Z"
+  },
+  "nvd_history/history_20260422_20260818_0160000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=160000",
+   "date_utc": "2026-12-05T06:56:58Z",
+   "downloaded_utc": "2026-12-05T06:56:58Z"
+  },
+  "nvd_history/history_20260422_20260818_0165000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=165000",
+   "date_utc": "2026-12-05T06:57:11Z",
+   "downloaded_utc": "2026-12-05T06:57:11Z"
+  },
+  "nvd_history/history_20260422_20260818_0170000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=170000",
+   "date_utc": "2026-12-05T06:57:22Z",
+   "downloaded_utc": "2026-12-05T06:57:22Z"
+  },
+  "nvd_history/history_20260422_20260818_0175000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=175000",
+   "date_utc": "2026-12-05T06:57:34Z",
+   "downloaded_utc": "2026-12-05T06:57:34Z"
+  },
+  "nvd_history/history_20260422_20260818_0180000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=180000",
+   "date_utc": "2026-12-05T06:57:48Z",
+   "downloaded_utc": "2026-12-05T06:57:48Z"
+  },
+  "nvd_history/history_20260422_20260818_0185000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=185000",
+   "date_utc": "2026-12-05T06:57:59Z",
+   "downloaded_utc": "2026-12-05T06:57:59Z"
+  },
+  "nvd_history/history_20260422_20260818_0190000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=190000",
+   "date_utc": "2026-12-05T06:58:12Z",
+   "downloaded_utc": "2026-12-05T06:58:12Z"
+  },
+  "nvd_history/history_20260422_20260818_0195000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=195000",
+   "date_utc": "2026-12-05T06:58:23Z",
+   "downloaded_utc": "2026-12-05T06:58:23Z"
+  },
+  "nvd_history/history_20260422_20260818_0200000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=200000",
+   "date_utc": "2026-12-05T06:58:34Z",
+   "downloaded_utc": "2026-12-05T06:58:34Z"
+  },
+  "nvd_history/history_20260422_20260818_0205000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=205000",
+   "date_utc": "2026-12-05T06:58:45Z",
+   "downloaded_utc": "2026-12-05T06:58:45Z"
+  },
+  "nvd_history/history_20260422_20260818_0210000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=210000",
+   "date_utc": "2026-12-05T06:58:59Z",
+   "downloaded_utc": "2026-12-05T06:58:59Z"
+  },
+  "nvd_history/history_20260422_20260818_0215000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=215000",
+   "date_utc": "2026-12-05T06:59:13Z",
+   "downloaded_utc": "2026-12-05T06:59:13Z"
+  },
+  "nvd_history/history_20260422_20260818_0220000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=220000",
+   "date_utc": "2026-12-05T06:59:27Z",
+   "downloaded_utc": "2026-12-05T06:59:27Z"
+  },
+  "nvd_history/history_20260422_20260818_0225000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=225000",
+   "date_utc": "2026-12-05T06:59:39Z",
+   "downloaded_utc": "2026-12-05T06:59:39Z"
+  },
+  "nvd_history/history_20260422_20260818_0230000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=230000",
+   "date_utc": "2026-12-05T06:59:51Z",
+   "downloaded_utc": "2026-12-05T06:59:51Z"
+  },
+  "nvd_history/history_20260422_20260818_0235000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=235000",
+   "date_utc": "2026-12-05T07:00:12Z",
+   "downloaded_utc": "2026-12-05T07:00:12Z"
+  },
+  "nvd_history/history_20260422_20260818_0240000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=240000",
+   "date_utc": "2026-12-05T07:00:41Z",
+   "downloaded_utc": "2026-12-05T07:00:41Z"
+  },
+  "nvd_history/history_20260422_20260818_0245000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=245000",
+   "date_utc": "2026-12-05T07:01:21Z",
+   "downloaded_utc": "2026-12-05T07:01:21Z"
+  },
+  "nvd_history/history_20260422_20260818_0250000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=250000",
+   "date_utc": "2026-12-05T07:01:47Z",
+   "downloaded_utc": "2026-12-05T07:01:47Z"
+  },
+  "nvd_history/history_20260422_20260818_0255000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=255000",
+   "date_utc": "2026-12-05T07:04:55Z",
+   "downloaded_utc": "2026-12-05T07:04:55Z"
+  },
+  "nvd_history/history_20260422_20260818_0260000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=260000",
+   "date_utc": "2026-12-05T07:05:22Z",
+   "downloaded_utc": "2026-12-05T07:05:22Z"
+  },
+  "nvd_history/history_20260422_20260818_0265000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=265000",
+   "date_utc": "2026-12-05T07:05:36Z",
+   "downloaded_utc": "2026-12-05T07:05:36Z"
+  },
+  "nvd_history/history_20260422_20260818_0270000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=270000",
+   "date_utc": "2026-12-05T07:05:53Z",
+   "downloaded_utc": "2026-12-05T07:05:53Z"
+  },
+  "nvd_history/history_20260422_20260818_0275000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=275000",
+   "date_utc": "2026-12-05T07:06:07Z",
+   "downloaded_utc": "2026-12-05T07:06:07Z"
+  },
+  "nvd_history/history_20260422_20260818_0280000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=280000",
+   "date_utc": "2026-12-05T07:06:31Z",
+   "downloaded_utc": "2026-12-05T07:06:31Z"
+  },
+  "nvd_history/history_20260422_20260818_0285000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=285000",
+   "date_utc": "2026-12-05T07:06:47Z",
+   "downloaded_utc": "2026-12-05T07:06:47Z"
+  },
+  "nvd_history/history_20260422_20260818_0290000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=290000",
+   "date_utc": "2026-12-05T07:07:00Z",
+   "downloaded_utc": "2026-12-05T07:07:00Z"
+  },
+  "nvd_history/history_20260422_20260818_0295000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=295000",
+   "date_utc": "2026-12-05T07:07:14Z",
+   "downloaded_utc": "2026-12-05T07:07:14Z"
+  },
+  "nvd_history/history_20260422_20260818_0300000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=300000",
+   "date_utc": "2026-12-05T07:07:29Z",
+   "downloaded_utc": "2026-12-05T07:07:29Z"
+  },
+  "nvd_history/history_20260422_20260818_0305000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=305000",
+   "date_utc": "2026-12-05T07:07:44Z",
+   "downloaded_utc": "2026-12-05T07:07:44Z"
+  },
+  "nvd_history/history_20260422_20260818_0310000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=310000",
+   "date_utc": "2026-12-05T07:08:00Z",
+   "downloaded_utc": "2026-12-05T07:08:00Z"
+  },
+  "nvd_history/history_20260422_20260818_0315000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=315000",
+   "date_utc": "2026-12-05T07:08:13Z",
+   "downloaded_utc": "2026-12-05T07:08:13Z"
+  },
+  "nvd_history/history_20260422_20260818_0320000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=320000",
+   "date_utc": "2026-12-05T07:08:25Z",
+   "downloaded_utc": "2026-12-05T07:08:25Z"
+  },
+  "nvd_history/history_20260422_20260818_0325000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=325000",
+   "date_utc": "2026-12-05T07:08:39Z",
+   "downloaded_utc": "2026-12-05T07:08:39Z"
+  },
+  "nvd_history/history_20260422_20260818_0330000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=330000",
+   "date_utc": "2026-12-05T07:08:51Z",
+   "downloaded_utc": "2026-12-05T07:08:51Z"
+  },
+  "nvd_history/history_20260422_20260818_0335000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=335000",
+   "date_utc": "2026-12-05T07:09:06Z",
+   "downloaded_utc": "2026-12-05T07:09:06Z"
+  },
+  "nvd_history/history_20260422_20260818_0340000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=340000",
+   "date_utc": "2026-12-05T07:09:19Z",
+   "downloaded_utc": "2026-12-05T07:09:19Z"
+  },
+  "nvd_history/history_20260422_20260818_0345000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=345000",
+   "date_utc": "2026-12-05T07:09:30Z",
+   "downloaded_utc": "2026-12-05T07:09:30Z"
+  },
+  "nvd_history/history_20260422_20260818_0350000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=350000",
+   "date_utc": "2026-12-05T07:09:42Z",
+   "downloaded_utc": "2026-12-05T07:09:42Z"
+  },
+  "nvd_history/history_20260422_20260818_0355000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=355000",
+   "date_utc": "2026-12-05T07:09:54Z",
+   "downloaded_utc": "2026-12-05T07:09:54Z"
+  },
+  "nvd_history/history_20260422_20260818_0360000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=360000",
+   "date_utc": "2026-12-05T07:10:07Z",
+   "downloaded_utc": "2026-12-05T07:10:07Z"
+  },
+  "nvd_history/history_20260422_20260818_0365000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=365000",
+   "date_utc": "2026-12-05T07:10:40Z",
+   "downloaded_utc": "2026-12-05T07:10:40Z"
+  },
+  "nvd_history/history_20260422_20260818_0370000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=370000",
+   "date_utc": "2026-12-05T07:10:59Z",
+   "downloaded_utc": "2026-12-05T07:10:59Z"
+  },
+  "nvd_history/history_20260422_20260818_0375000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=375000",
+   "date_utc": "2026-12-05T07:11:13Z",
+   "downloaded_utc": "2026-12-05T07:11:13Z"
+  },
+  "nvd_history/history_20260422_20260818_0380000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=380000",
+   "date_utc": "2026-12-05T07:11:26Z",
+   "downloaded_utc": "2026-12-05T07:11:26Z"
+  },
+  "nvd_history/history_20260422_20260818_0385000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=385000",
+   "date_utc": "2026-12-05T07:11:38Z",
+   "downloaded_utc": "2026-12-05T07:11:38Z"
+  },
+  "nvd_history/history_20260422_20260818_0390000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=390000",
+   "date_utc": "2026-12-05T07:11:51Z",
+   "downloaded_utc": "2026-12-05T07:11:51Z"
+  },
+  "nvd_history/history_20260422_20260818_0395000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=395000",
+   "date_utc": "2026-12-05T07:12:06Z",
+   "downloaded_utc": "2026-12-05T07:12:06Z"
+  },
+  "nvd_history/history_20260422_20260818_0400000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=400000",
+   "date_utc": "2026-12-05T07:12:33Z",
+   "downloaded_utc": "2026-12-05T07:12:33Z"
+  },
+  "nvd_history/history_20260422_20260818_0405000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=405000",
+   "date_utc": "2026-12-05T07:12:45Z",
+   "downloaded_utc": "2026-12-05T07:12:45Z"
+  },
+  "nvd_history/history_20260422_20260818_0410000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=410000",
+   "date_utc": "2026-12-05T07:12:56Z",
+   "downloaded_utc": "2026-12-05T07:12:56Z"
+  },
+  "nvd_history/history_20260422_20260818_0415000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=415000",
+   "date_utc": "2026-12-05T07:13:09Z",
+   "downloaded_utc": "2026-12-05T07:13:09Z"
+  },
+  "nvd_history/history_20260422_20260818_0420000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=420000",
+   "date_utc": "2026-12-05T07:13:20Z",
+   "downloaded_utc": "2026-12-05T07:13:20Z"
+  },
+  "nvd_history/history_20260422_20260818_0425000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=425000",
+   "date_utc": "2026-12-05T07:13:33Z",
+   "downloaded_utc": "2026-12-05T07:13:33Z"
+  },
+  "nvd_history/history_20260422_20260818_0430000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=430000",
+   "date_utc": "2026-12-05T07:13:45Z",
+   "downloaded_utc": "2026-12-05T07:13:45Z"
+  },
+  "nvd_history/history_20260422_20260818_0435000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=435000",
+   "date_utc": "2026-12-05T07:16:40Z",
+   "downloaded_utc": "2026-12-05T07:16:40Z"
+  },
+  "nvd_history/history_20260422_20260818_0440000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=440000",
+   "date_utc": "2026-12-05T07:16:53Z",
+   "downloaded_utc": "2026-12-05T07:16:53Z"
+  },
+  "nvd_history/history_20260422_20260818_0445000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=445000",
+   "date_utc": "2026-12-05T07:17:13Z",
+   "downloaded_utc": "2026-12-05T07:17:13Z"
+  },
+  "nvd_history/history_20260422_20260818_0450000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=450000",
+   "date_utc": "2026-12-05T07:17:24Z",
+   "downloaded_utc": "2026-12-05T07:17:24Z"
+  },
+  "nvd_history/history_20260422_20260818_0455000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=455000",
+   "date_utc": "2026-12-05T07:18:01Z",
+   "downloaded_utc": "2026-12-05T07:18:01Z"
+  },
+  "nvd_history/history_20260422_20260818_0460000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=460000",
+   "date_utc": "2026-12-05T07:18:16Z",
+   "downloaded_utc": "2026-12-05T07:18:16Z"
+  },
+  "nvd_history/history_20260422_20260818_0465000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=465000",
+   "date_utc": "2026-12-05T07:18:29Z",
+   "downloaded_utc": "2026-12-05T07:18:29Z"
+  },
+  "nvd_history/history_20260422_20260818_0470000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=470000",
+   "date_utc": "2026-12-05T07:18:43Z",
+   "downloaded_utc": "2026-12-05T07:18:43Z"
+  },
+  "nvd_history/history_20260422_20260818_0475000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=475000",
+   "date_utc": "2026-12-05T07:18:55Z",
+   "downloaded_utc": "2026-12-05T07:18:55Z"
+  },
+  "nvd_history/history_20260422_20260818_0480000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=480000",
+   "date_utc": "2026-12-05T07:19:08Z",
+   "downloaded_utc": "2026-12-05T07:19:08Z"
+  },
+  "nvd_history/history_20260422_20260818_0485000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=485000",
+   "date_utc": "2026-12-05T07:19:21Z",
+   "downloaded_utc": "2026-12-05T07:19:21Z"
+  },
+  "nvd_history/history_20260422_20260818_0490000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=490000",
+   "date_utc": "2026-12-05T07:19:37Z",
+   "downloaded_utc": "2026-12-05T07:19:37Z"
+  },
+  "nvd_history/history_20260422_20260818_0495000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=495000",
+   "date_utc": "2026-12-05T07:19:50Z",
+   "downloaded_utc": "2026-12-05T07:19:50Z"
+  },
+  "nvd_history/history_20260422_20260818_0500000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=500000",
+   "date_utc": "2026-12-05T07:20:03Z",
+   "downloaded_utc": "2026-12-05T07:20:03Z"
+  },
+  "nvd_history/history_20260422_20260818_0505000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=505000",
+   "date_utc": "2026-12-05T07:20:24Z",
+   "downloaded_utc": "2026-12-05T07:20:24Z"
+  },
+  "nvd_history/history_20260422_20260818_0510000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=510000",
+   "date_utc": "2026-12-05T07:20:39Z",
+   "downloaded_utc": "2026-12-05T07:20:39Z"
+  },
+  "nvd_history/history_20260422_20260818_0515000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=515000",
+   "date_utc": "2026-12-05T07:20:54Z",
+   "downloaded_utc": "2026-12-05T07:20:54Z"
+  },
+  "nvd_history/history_20260422_20260818_0520000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=520000",
+   "date_utc": "2026-12-05T07:21:08Z",
+   "downloaded_utc": "2026-12-05T07:21:08Z"
+  },
+  "nvd_history/history_20260422_20260818_0525000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=525000",
+   "date_utc": "2026-12-05T07:21:23Z",
+   "downloaded_utc": "2026-12-05T07:21:23Z"
+  },
+  "nvd_history/history_20260422_20260818_0530000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=530000",
+   "date_utc": "2026-12-05T07:21:36Z",
+   "downloaded_utc": "2026-12-05T07:21:36Z"
+  },
+  "nvd_history/history_20260422_20260818_0535000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=535000",
+   "date_utc": "2026-12-05T07:21:49Z",
+   "downloaded_utc": "2026-12-05T07:21:49Z"
+  },
+  "nvd_history/history_20260422_20260818_0540000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=540000",
+   "date_utc": "2026-12-05T07:22:00Z",
+   "downloaded_utc": "2026-12-05T07:22:00Z"
+  },
+  "nvd_history/history_20260422_20260818_0545000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=545000",
+   "date_utc": "2026-12-05T07:22:11Z",
+   "downloaded_utc": "2026-12-05T07:22:11Z"
+  },
+  "nvd_history/history_20260422_20260818_0550000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=550000",
+   "date_utc": "2026-12-05T07:22:24Z",
+   "downloaded_utc": "2026-12-05T07:22:24Z"
+  },
+  "nvd_history/history_20260422_20260818_0555000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=555000",
+   "date_utc": "2026-12-05T07:22:36Z",
+   "downloaded_utc": "2026-12-05T07:22:36Z"
+  },
+  "nvd_history/history_20260422_20260818_0560000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=560000",
+   "date_utc": "2026-12-05T07:22:49Z",
+   "downloaded_utc": "2026-12-05T07:22:49Z"
+  },
+  "nvd_history/history_20260422_20260818_0565000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=565000",
+   "date_utc": "2026-12-05T07:23:00Z",
+   "downloaded_utc": "2026-12-05T07:23:00Z"
+  },
+  "nvd_history/history_20260422_20260818_0570000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=570000",
+   "date_utc": "2026-12-05T07:23:23Z",
+   "downloaded_utc": "2026-12-05T07:23:23Z"
+  },
+  "nvd_history/history_20260422_20260818_0575000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=575000",
+   "date_utc": "2026-12-05T09:59:44Z",
+   "downloaded_utc": "2026-12-05T09:59:44Z"
+  },
+  "nvd_history/history_20260422_20260818_0580000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=580000",
+   "date_utc": "2026-12-05T09:59:58Z",
+   "downloaded_utc": "2026-12-05T09:59:58Z"
+  },
+  "nvd_history/history_20260422_20260818_0585000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=585000",
+   "date_utc": "2026-12-05T10:00:38Z",
+   "downloaded_utc": "2026-12-05T10:00:38Z"
+  },
+  "nvd_history/history_20260422_20260818_0590000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=590000",
+   "date_utc": "2026-12-05T10:00:53Z",
+   "downloaded_utc": "2026-12-05T10:00:53Z"
+  },
+  "nvd_history/history_20260422_20260818_0595000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=595000",
+   "date_utc": "2026-12-05T10:01:37Z",
+   "downloaded_utc": "2026-12-05T10:01:37Z"
+  },
+  "nvd_history/history_20260422_20260818_0600000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=600000",
+   "date_utc": "2026-12-05T10:02:04Z",
+   "downloaded_utc": "2026-12-05T10:02:04Z"
+  },
+  "nvd_history/history_20260422_20260818_0605000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=605000",
+   "date_utc": "2026-12-05T10:02:15Z",
+   "downloaded_utc": "2026-12-05T10:02:15Z"
+  },
+  "nvd_history/history_20260422_20260818_0610000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=610000",
+   "date_utc": "2026-12-05T10:02:33Z",
+   "downloaded_utc": "2026-12-05T10:02:33Z"
+  },
+  "nvd_history/history_20260422_20260818_0615000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=615000",
+   "date_utc": "2026-12-05T10:02:45Z",
+   "downloaded_utc": "2026-12-05T10:02:45Z"
+  },
+  "nvd_history/history_20260422_20260818_0620000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=620000",
+   "date_utc": "2026-12-05T10:03:01Z",
+   "downloaded_utc": "2026-12-05T10:03:01Z"
+  },
+  "nvd_history/history_20260422_20260818_0625000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=625000",
+   "date_utc": "2026-12-05T10:03:17Z",
+   "downloaded_utc": "2026-12-05T10:03:17Z"
+  },
+  "nvd_history/history_20260422_20260818_0630000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=630000",
+   "date_utc": "2026-12-05T10:03:30Z",
+   "downloaded_utc": "2026-12-05T10:03:30Z"
+  },
+  "nvd_history/history_20260422_20260818_0635000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=635000",
+   "date_utc": "2026-12-05T10:03:43Z",
+   "downloaded_utc": "2026-12-05T10:03:43Z"
+  },
+  "nvd_history/history_20260422_20260818_0640000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=640000",
+   "date_utc": "2026-12-05T10:04:00Z",
+   "downloaded_utc": "2026-12-05T10:04:00Z"
+  },
+  "nvd_history/history_20260422_20260818_0645000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=645000",
+   "date_utc": "2026-12-05T10:04:31Z",
+   "downloaded_utc": "2026-12-05T10:04:31Z"
+  },
+  "nvd_history/history_20260422_20260818_0650000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=650000",
+   "date_utc": "2026-12-05T10:04:43Z",
+   "downloaded_utc": "2026-12-05T10:04:43Z"
+  },
+  "nvd_history/history_20260422_20260818_0655000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=655000",
+   "date_utc": "2026-12-05T10:04:55Z",
+   "downloaded_utc": "2026-12-05T10:04:55Z"
+  },
+  "nvd_history/history_20260422_20260818_0660000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=660000",
+   "date_utc": "2026-12-05T10:05:27Z",
+   "downloaded_utc": "2026-12-05T10:05:27Z"
+  },
+  "nvd_history/history_20260422_20260818_0665000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=665000",
+   "date_utc": "2026-12-05T10:05:41Z",
+   "downloaded_utc": "2026-12-05T10:05:41Z"
+  },
+  "nvd_history/history_20260422_20260818_0670000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=670000",
+   "date_utc": "2026-12-05T10:05:56Z",
+   "downloaded_utc": "2026-12-05T10:05:56Z"
+  },
+  "nvd_history/history_20260422_20260818_0675000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=675000",
+   "date_utc": "2026-12-05T10:06:07Z",
+   "downloaded_utc": "2026-12-05T10:06:07Z"
+  },
+  "nvd_history/history_20260422_20260818_0680000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=680000",
+   "date_utc": "2026-12-05T10:06:25Z",
+   "downloaded_utc": "2026-12-05T10:06:25Z"
+  },
+  "nvd_history/history_20260422_20260818_0685000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=685000",
+   "date_utc": "2026-12-05T10:06:37Z",
+   "downloaded_utc": "2026-12-05T10:06:37Z"
+  },
+  "nvd_history/history_20260422_20260818_0690000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=690000",
+   "date_utc": "2026-12-05T10:06:48Z",
+   "downloaded_utc": "2026-12-05T10:06:48Z"
+  },
+  "nvd_history/history_20260422_20260818_0695000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=695000",
+   "date_utc": "2026-12-05T10:07:00Z",
+   "downloaded_utc": "2026-12-05T10:07:00Z"
+  },
+  "nvd_history/history_20260422_20260818_0700000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=700000",
+   "date_utc": "2026-12-05T10:07:13Z",
+   "downloaded_utc": "2026-12-05T10:07:13Z"
+  },
+  "nvd_history/history_20260422_20260818_0705000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-04-22T00%3A00%3A00.000&changeEndDate=2026-08-18T23%3A59%3A59.999&resultsPerPage=5000&startIndex=705000",
+   "date_utc": "2026-12-05T10:07:28Z",
+   "downloaded_utc": "2026-12-05T10:07:28Z"
+  },
+  "nvd_history/history_20260819_20261130_0000000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=0",
+   "date_utc": "2026-12-05T10:07:45Z",
+   "downloaded_utc": "2026-12-05T10:07:45Z"
+  },
+  "nvd_history/history_20260819_20261130_0005000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=5000",
+   "date_utc": "2026-12-05T10:08:02Z",
+   "downloaded_utc": "2026-12-05T10:08:02Z"
+  },
+  "nvd_history/history_20260819_20261130_0010000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=10000",
+   "date_utc": "2026-12-05T10:08:12Z",
+   "downloaded_utc": "2026-12-05T10:08:12Z"
+  },
+  "nvd_history/history_20260819_20261130_0015000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=15000",
+   "date_utc": "2026-12-05T10:08:23Z",
+   "downloaded_utc": "2026-12-05T10:08:23Z"
+  },
+  "nvd_history/history_20260819_20261130_0020000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=20000",
+   "date_utc": "2026-12-05T10:08:33Z",
+   "downloaded_utc": "2026-12-05T10:08:33Z"
+  },
+  "nvd_history/history_20260819_20261130_0025000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=25000",
+   "date_utc": "2026-12-05T10:08:43Z",
+   "downloaded_utc": "2026-12-05T10:08:43Z"
+  },
+  "nvd_history/history_20260819_20261130_0030000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=30000",
+   "date_utc": "2026-12-05T10:08:53Z",
+   "downloaded_utc": "2026-12-05T10:08:53Z"
+  },
+  "nvd_history/history_20260819_20261130_0035000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=35000",
+   "date_utc": "2026-12-05T10:09:03Z",
+   "downloaded_utc": "2026-12-05T10:09:03Z"
+  },
+  "nvd_history/history_20260819_20261130_0040000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=40000",
+   "date_utc": "2026-12-05T10:09:14Z",
+   "downloaded_utc": "2026-12-05T10:09:14Z"
+  },
+  "nvd_history/history_20260819_20261130_0045000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=45000",
+   "date_utc": "2026-12-05T10:09:26Z",
+   "downloaded_utc": "2026-12-05T10:09:26Z"
+  },
+  "nvd_history/history_20260819_20261130_0050000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=50000",
+   "date_utc": "2026-12-05T10:09:36Z",
+   "downloaded_utc": "2026-12-05T10:09:36Z"
+  },
+  "nvd_history/history_20260819_20261130_0055000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=55000",
+   "date_utc": "2026-12-05T10:09:49Z",
+   "downloaded_utc": "2026-12-05T10:09:49Z"
+  },
+  "nvd_history/history_20260819_20261130_0060000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=60000",
+   "date_utc": "2026-12-05T10:09:59Z",
+   "downloaded_utc": "2026-12-05T10:09:59Z"
+  },
+  "nvd_history/history_20260819_20261130_0065000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=65000",
+   "date_utc": "2026-12-05T10:10:09Z",
+   "downloaded_utc": "2026-12-05T10:10:09Z"
+  },
+  "nvd_history/history_20260819_20261130_0070000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=70000",
+   "date_utc": "2026-12-05T10:10:20Z",
+   "downloaded_utc": "2026-12-05T10:10:20Z"
+  },
+  "nvd_history/history_20260819_20261130_0075000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=75000",
+   "date_utc": "2026-12-05T10:10:31Z",
+   "downloaded_utc": "2026-12-05T10:10:31Z"
+  },
+  "nvd_history/history_20260819_20261130_0080000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=80000",
+   "date_utc": "2026-12-05T10:10:42Z",
+   "downloaded_utc": "2026-12-05T10:10:42Z"
+  },
+  "nvd_history/history_20260819_20261130_0085000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=85000",
+   "date_utc": "2026-12-05T10:10:53Z",
+   "downloaded_utc": "2026-12-05T10:10:53Z"
+  },
+  "nvd_history/history_20260819_20261130_0090000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=90000",
+   "date_utc": "2026-12-05T10:11:04Z",
+   "downloaded_utc": "2026-12-05T10:11:04Z"
+  },
+  "nvd_history/history_20260819_20261130_0095000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=95000",
+   "date_utc": "2026-12-05T10:11:15Z",
+   "downloaded_utc": "2026-12-05T10:11:15Z"
+  },
+  "nvd_history/history_20260819_20261130_0100000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=100000",
+   "date_utc": "2026-12-05T10:11:26Z",
+   "downloaded_utc": "2026-12-05T10:11:26Z"
+  },
+  "nvd_history/history_20260819_20261130_0105000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=105000",
+   "date_utc": "2026-12-05T10:11:36Z",
+   "downloaded_utc": "2026-12-05T10:11:36Z"
+  },
+  "nvd_history/history_20260819_20261130_0110000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=110000",
+   "date_utc": "2026-12-05T10:11:47Z",
+   "downloaded_utc": "2026-12-05T10:11:47Z"
+  },
+  "nvd_history/history_20260819_20261130_0115000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=115000",
+   "date_utc": "2026-12-05T10:12:02Z",
+   "downloaded_utc": "2026-12-05T10:12:02Z"
+  },
+  "nvd_history/history_20260819_20261130_0120000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=120000",
+   "date_utc": "2026-12-05T10:12:12Z",
+   "downloaded_utc": "2026-12-05T10:12:12Z"
+  },
+  "nvd_history/history_20260819_20261130_0125000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=125000",
+   "date_utc": "2026-12-05T10:12:23Z",
+   "downloaded_utc": "2026-12-05T10:12:23Z"
+  },
+  "nvd_history/history_20260819_20261130_0130000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=130000",
+   "date_utc": "2026-12-05T10:12:33Z",
+   "downloaded_utc": "2026-12-05T10:12:33Z"
+  },
+  "nvd_history/history_20260819_20261130_0135000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=135000",
+   "date_utc": "2026-12-05T10:12:43Z",
+   "downloaded_utc": "2026-12-05T10:12:43Z"
+  },
+  "nvd_history/history_20260819_20261130_0140000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=140000",
+   "date_utc": "2026-12-05T10:12:55Z",
+   "downloaded_utc": "2026-12-05T10:12:55Z"
+  },
+  "nvd_history/history_20260819_20261130_0145000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=145000",
+   "date_utc": "2026-12-05T10:13:05Z",
+   "downloaded_utc": "2026-12-05T10:13:05Z"
+  },
+  "nvd_history/history_20260819_20261130_0150000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=150000",
+   "date_utc": "2026-12-05T10:13:15Z",
+   "downloaded_utc": "2026-12-05T10:13:15Z"
+  },
+  "nvd_history/history_20260819_20261130_0155000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=155000",
+   "date_utc": "2026-12-05T10:13:25Z",
+   "downloaded_utc": "2026-12-05T10:13:25Z"
+  },
+  "nvd_history/history_20260819_20261130_0160000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=160000",
+   "date_utc": "2026-12-05T10:13:35Z",
+   "downloaded_utc": "2026-12-05T10:13:35Z"
+  },
+  "nvd_history/history_20260819_20261130_0165000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=165000",
+   "date_utc": "2026-12-05T10:13:45Z",
+   "downloaded_utc": "2026-12-05T10:13:45Z"
+  },
+  "nvd_history/history_20260819_20261130_0170000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=170000",
+   "date_utc": "2026-12-05T10:13:56Z",
+   "downloaded_utc": "2026-12-05T10:13:56Z"
+  },
+  "nvd_history/history_20260819_20261130_0175000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=175000",
+   "date_utc": "2026-12-05T10:14:07Z",
+   "downloaded_utc": "2026-12-05T10:14:07Z"
+  },
+  "nvd_history/history_20260819_20261130_0180000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=180000",
+   "date_utc": "2026-12-05T10:14:17Z",
+   "downloaded_utc": "2026-12-05T10:14:17Z"
+  },
+  "nvd_history/history_20260819_20261130_0185000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=185000",
+   "date_utc": "2026-12-05T10:14:27Z",
+   "downloaded_utc": "2026-12-05T10:14:27Z"
+  },
+  "nvd_history/history_20260819_20261130_0190000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=190000",
+   "date_utc": "2026-12-05T10:14:37Z",
+   "downloaded_utc": "2026-12-05T10:14:37Z"
+  },
+  "nvd_history/history_20260819_20261130_0195000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=195000",
+   "date_utc": "2026-12-05T10:14:48Z",
+   "downloaded_utc": "2026-12-05T10:14:48Z"
+  },
+  "nvd_history/history_20260819_20261130_0200000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=200000",
+   "date_utc": "2026-12-05T10:14:59Z",
+   "downloaded_utc": "2026-12-05T10:14:59Z"
+  },
+  "nvd_history/history_20260819_20261130_0205000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=205000",
+   "date_utc": "2026-12-05T10:15:16Z",
+   "downloaded_utc": "2026-12-05T10:15:16Z"
+  },
+  "nvd_history/history_20260819_20261130_0210000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=210000",
+   "date_utc": "2026-12-05T10:15:26Z",
+   "downloaded_utc": "2026-12-05T10:15:26Z"
+  },
+  "nvd_history/history_20260819_20261130_0215000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=215000",
+   "date_utc": "2026-12-05T10:15:37Z",
+   "downloaded_utc": "2026-12-05T10:15:37Z"
+  },
+  "nvd_history/history_20260819_20261130_0220000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=220000",
+   "date_utc": "2026-12-05T10:15:51Z",
+   "downloaded_utc": "2026-12-05T10:15:51Z"
+  },
+  "nvd_history/history_20260819_20261130_0225000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=225000",
+   "date_utc": "2026-12-05T10:16:02Z",
+   "downloaded_utc": "2026-12-05T10:16:02Z"
+  },
+  "nvd_history/history_20260819_20261130_0230000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=230000",
+   "date_utc": "2026-12-05T10:16:17Z",
+   "downloaded_utc": "2026-12-05T10:16:17Z"
+  },
+  "nvd_history/history_20260819_20261130_0235000.json": {
+   "source_url": "https://services.nvd.nist.gov/rest/json/cvehistory/2.0?changeStartDate=2026-08-19T00%3A00%3A00.000&changeEndDate=2026-11-30T23%3A59%3A59.999&resultsPerPage=5000&startIndex=235000",
+   "date_utc": "2026-12-05T10:16:27Z",
+   "downloaded_utc": "2026-12-05T10:16:27Z"
+  }
+ },
+ "events": [
+  {
+   "time": "2026-12-05T06:23:25Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20250101_20250429_0000000.json: 5000 events (window total 53353), elapsed 0.1 min"
+  },
+  {
+   "time": "2026-12-05T06:23:41Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20250101_20250429_0005000.json: 5000 events (window total 53353), elapsed 0.4 min"
+  },
+  {
+   "time": "2026-12-05T06:23:52Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20250101_20250429_0010000.json: 5000 events (window total 53353), elapsed 0.5 min"
+  },
+  {
+   "time": "2026-12-05T06:24:02Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20250101_20250429_0015000.json: 5000 events (window total 53353), elapsed 0.7 min"
+  },
+  {
+   "time": "2026-12-05T06:24:12Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20250101_20250429_0020000.json: 5000 events (window total 53353), elapsed 0.9 min"
+  },
+  {
+   "time": "2026-12-05T06:24:26Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20250101_20250429_0025000.json: 5000 events (window total 53353), elapsed 1.1 min"
+  },
+  {
+   "time": "2026-12-05T06:24:40Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20250101_20250429_0030000.json: 5000 events (window total 53353), elapsed 1.4 min"
+  },
+  {
+   "time": "2026-12-05T06:24:51Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20250101_20250429_0035000.json: 5000 events (window total 53353), elapsed 1.5 min"
+  },
+  {
+   "time": "2026-12-05T06:25:01Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20250101_20250429_0040000.json: 5000 events (window total 53353), elapsed 1.7 min"
+  },
+  {
+   "time": "2026-12-05T06:25:12Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20250101_20250429_0045000.json: 5000 events (window total 53353), elapsed 1.9 min"
+  },
+  {
+   "time": "2026-12-05T06:25:23Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20250101_20250429_0050000.json: 3353 events (window total 53353), elapsed 2.1 min"
+  },
+  {
+   "time": "2026-12-05T06:25:56Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20250430_20250826_0000000.json: 5000 events (window total 45548), elapsed 2.6 min"
+  },
+  {
+   "time": "2026-12-05T06:26:24Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20250430_20250826_0005000.json: 5000 events (window total 45548), elapsed 3.1 min"
+  },
+  {
+   "time": "2026-12-05T06:26:44Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20250430_20250826_0010000.json: 5000 events (window total 45548), elapsed 3.4 min"
+  },
+  {
+   "time": "2026-12-05T06:27:04Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20250430_20250826_0015000.json: 5000 events (window total 45548), elapsed 3.8 min"
+  },
+  {
+   "time": "2026-12-05T06:27:25Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20250430_20250826_0020000.json: 5000 events (window total 45548), elapsed 4.1 min"
+  },
+  {
+   "time": "2026-12-05T06:27:38Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20250430_20250826_0025000.json: 5000 events (window total 45548), elapsed 4.3 min"
+  },
+  {
+   "time": "2026-12-05T06:27:49Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20250430_20250826_0030000.json: 5000 events (window total 45548), elapsed 4.5 min"
+  },
+  {
+   "time": "2026-12-05T06:28:00Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20250430_20250826_0035000.json: 5000 events (window total 45548), elapsed 4.7 min"
+  },
+  {
+   "time": "2026-12-05T06:28:15Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20250430_20250826_0040000.json: 5000 events (window total 45548), elapsed 4.9 min"
+  },
+  {
+   "time": "2026-12-05T06:28:30Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20250430_20250826_0045000.json: 548 events (window total 45548), elapsed 5.2 min"
+  },
+  {
+   "time": "2026-12-05T06:29:15Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20250827_20251223_0000000.json: 5000 events (window total 57540), elapsed 5.9 min"
+  },
+  {
+   "time": "2026-12-05T06:29:48Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20250827_20251223_0005000.json: 5000 events (window total 57540), elapsed 6.5 min"
+  },
+  {
+   "time": "2026-12-05T06:30:01Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20250827_20251223_0010000.json: 5000 events (window total 57540), elapsed 6.7 min"
+  },
+  {
+   "time": "2026-12-05T06:30:25Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20250827_20251223_0015000.json: 5000 events (window total 57540), elapsed 7.1 min"
+  },
+  {
+   "time": "2026-12-05T06:32:44Z",
+   "step": "history",
+   "status": "retry",
+   "msg": "history_20250827_20251223_0020000.json attempt 1: HTTP Error 524: <none>"
+  },
+  {
+   "time": "2026-12-05T06:33:22Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20250827_20251223_0020000.json: 5000 events (window total 57540), elapsed 10.0 min"
+  },
+  {
+   "time": "2026-12-05T06:33:37Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20250827_20251223_0025000.json: 5000 events (window total 57540), elapsed 10.3 min"
+  },
+  {
+   "time": "2026-12-05T06:33:54Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20250827_20251223_0030000.json: 5000 events (window total 57540), elapsed 10.6 min"
+  },
+  {
+   "time": "2026-12-05T06:34:17Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20250827_20251223_0035000.json: 5000 events (window total 57540), elapsed 11.0 min"
+  },
+  {
+   "time": "2026-12-05T06:34:34Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20250827_20251223_0040000.json: 5000 events (window total 57540), elapsed 11.2 min"
+  },
+  {
+   "time": "2026-12-05T06:34:55Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20250827_20251223_0045000.json: 5000 events (window total 57540), elapsed 11.6 min"
+  },
+  {
+   "time": "2026-12-05T06:37:20Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20250827_20251223_0050000.json: 5000 events (window total 57540), elapsed 14.0 min"
+  },
+  {
+   "time": "2026-12-05T06:38:34Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20250827_20251223_0055000.json: 2540 events (window total 57540), elapsed 15.3 min"
+  },
+  {
+   "time": "2026-12-05T06:39:04Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20251224_20260421_0000000.json: 5000 events (window total 85563), elapsed 15.8 min"
+  },
+  {
+   "time": "2026-12-05T06:39:16Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20251224_20260421_0005000.json: 5000 events (window total 85563), elapsed 16.0 min"
+  },
+  {
+   "time": "2026-12-05T06:39:44Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20251224_20260421_0010000.json: 5000 events (window total 85563), elapsed 16.4 min"
+  },
+  {
+   "time": "2026-12-05T06:40:30Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20251224_20260421_0015000.json: 5000 events (window total 85563), elapsed 17.2 min"
+  },
+  {
+   "time": "2026-12-05T06:40:44Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20251224_20260421_0020000.json: 5000 events (window total 85563), elapsed 17.4 min"
+  },
+  {
+   "time": "2026-12-05T06:42:21Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20251224_20260421_0025000.json: 5000 events (window total 85563), elapsed 19.0 min"
+  },
+  {
+   "time": "2026-12-05T06:42:48Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20251224_20260421_0030000.json: 5000 events (window total 85563), elapsed 19.5 min"
+  },
+  {
+   "time": "2026-12-05T06:43:03Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20251224_20260421_0035000.json: 5000 events (window total 85563), elapsed 19.7 min"
+  },
+  {
+   "time": "2026-12-05T06:43:30Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20251224_20260421_0040000.json: 5000 events (window total 85563), elapsed 20.2 min"
+  },
+  {
+   "time": "2026-12-05T06:43:52Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20251224_20260421_0045000.json: 5000 events (window total 85563), elapsed 20.5 min"
+  },
+  {
+   "time": "2026-12-05T06:44:26Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20251224_20260421_0050000.json: 5000 events (window total 85563), elapsed 21.1 min"
+  },
+  {
+   "time": "2026-12-05T06:44:37Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20251224_20260421_0055000.json: 5000 events (window total 85563), elapsed 21.3 min"
+  },
+  {
+   "time": "2026-12-05T06:44:46Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20251224_20260421_0060000.json: 5000 events (window total 85563), elapsed 21.5 min"
+  },
+  {
+   "time": "2026-12-05T06:44:56Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20251224_20260421_0065000.json: 5000 events (window total 85563), elapsed 21.6 min"
+  },
+  {
+   "time": "2026-12-05T06:45:06Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20251224_20260421_0070000.json: 5000 events (window total 85563), elapsed 21.8 min"
+  },
+  {
+   "time": "2026-12-05T06:45:16Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20251224_20260421_0075000.json: 5000 events (window total 85563), elapsed 21.9 min"
+  },
+  {
+   "time": "2026-12-05T06:45:26Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20251224_20260421_0080000.json: 5000 events (window total 85563), elapsed 22.1 min"
+  },
+  {
+   "time": "2026-12-05T06:45:36Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20251224_20260421_0085000.json: 563 events (window total 85563), elapsed 22.3 min"
+  },
+  {
+   "time": "2026-12-05T06:46:11Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0000000.json: 5000 events (window total 709825), elapsed 22.9 min"
+  },
+  {
+   "time": "2026-12-05T06:46:30Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0005000.json: 5000 events (window total 709825), elapsed 23.2 min"
+  },
+  {
+   "time": "2026-12-05T06:46:46Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0010000.json: 5000 events (window total 709825), elapsed 23.4 min"
+  },
+  {
+   "time": "2026-12-05T06:47:08Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0015000.json: 5000 events (window total 709825), elapsed 23.8 min"
+  },
+  {
+   "time": "2026-12-05T06:47:25Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0020000.json: 5000 events (window total 709825), elapsed 24.1 min"
+  },
+  {
+   "time": "2026-12-05T06:47:43Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0025000.json: 5000 events (window total 709825), elapsed 24.4 min"
+  },
+  {
+   "time": "2026-12-05T06:48:01Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0030000.json: 5000 events (window total 709825), elapsed 24.7 min"
+  },
+  {
+   "time": "2026-12-05T06:48:21Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0035000.json: 5000 events (window total 709825), elapsed 25.0 min"
+  },
+  {
+   "time": "2026-12-05T06:50:38Z",
+   "step": "history",
+   "status": "retry",
+   "msg": "history_20260422_20260818_0040000.json attempt 1: HTTP Error 524: <none>"
+  },
+  {
+   "time": "2026-12-05T06:51:27Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0040000.json: 5000 events (window total 709825), elapsed 28.1 min"
+  },
+  {
+   "time": "2026-12-05T06:51:55Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0045000.json: 5000 events (window total 709825), elapsed 28.6 min"
+  },
+  {
+   "time": "2026-12-05T06:52:12Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0050000.json: 5000 events (window total 709825), elapsed 28.9 min"
+  },
+  {
+   "time": "2026-12-05T06:52:24Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0055000.json: 5000 events (window total 709825), elapsed 29.1 min"
+  },
+  {
+   "time": "2026-12-05T06:52:35Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0060000.json: 5000 events (window total 709825), elapsed 29.3 min"
+  },
+  {
+   "time": "2026-12-05T06:52:47Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0065000.json: 5000 events (window total 709825), elapsed 29.5 min"
+  },
+  {
+   "time": "2026-12-05T06:52:59Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0070000.json: 5000 events (window total 709825), elapsed 29.7 min"
+  },
+  {
+   "time": "2026-12-05T06:53:13Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0075000.json: 5000 events (window total 709825), elapsed 29.9 min"
+  },
+  {
+   "time": "2026-12-05T06:53:25Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0080000.json: 5000 events (window total 709825), elapsed 30.1 min"
+  },
+  {
+   "time": "2026-12-05T06:53:38Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0085000.json: 5000 events (window total 709825), elapsed 30.3 min"
+  },
+  {
+   "time": "2026-12-05T06:53:48Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0090000.json: 5000 events (window total 709825), elapsed 30.5 min"
+  },
+  {
+   "time": "2026-12-05T06:53:59Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0095000.json: 5000 events (window total 709825), elapsed 30.7 min"
+  },
+  {
+   "time": "2026-12-05T06:54:11Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0100000.json: 5000 events (window total 709825), elapsed 30.9 min"
+  },
+  {
+   "time": "2026-12-05T06:54:24Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0105000.json: 5000 events (window total 709825), elapsed 31.1 min"
+  },
+  {
+   "time": "2026-12-05T06:54:37Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0110000.json: 5000 events (window total 709825), elapsed 31.3 min"
+  },
+  {
+   "time": "2026-12-05T06:54:52Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0115000.json: 5000 events (window total 709825), elapsed 31.5 min"
+  },
+  {
+   "time": "2026-12-05T06:55:03Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0120000.json: 5000 events (window total 709825), elapsed 31.7 min"
+  },
+  {
+   "time": "2026-12-05T06:55:18Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0125000.json: 5000 events (window total 709825), elapsed 32.0 min"
+  },
+  {
+   "time": "2026-12-05T06:55:29Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0130000.json: 5000 events (window total 709825), elapsed 32.2 min"
+  },
+  {
+   "time": "2026-12-05T06:55:42Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0135000.json: 5000 events (window total 709825), elapsed 32.4 min"
+  },
+  {
+   "time": "2026-12-05T06:55:53Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0140000.json: 5000 events (window total 709825), elapsed 32.6 min"
+  },
+  {
+   "time": "2026-12-05T06:56:04Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0145000.json: 5000 events (window total 709825), elapsed 32.8 min"
+  },
+  {
+   "time": "2026-12-05T06:56:15Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0150000.json: 5000 events (window total 709825), elapsed 32.9 min"
+  },
+  {
+   "time": "2026-12-05T06:56:47Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0155000.json: 5000 events (window total 709825), elapsed 33.5 min"
+  },
+  {
+   "time": "2026-12-05T06:56:58Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0160000.json: 5000 events (window total 709825), elapsed 33.6 min"
+  },
+  {
+   "time": "2026-12-05T06:57:11Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0165000.json: 5000 events (window total 709825), elapsed 33.9 min"
+  },
+  {
+   "time": "2026-12-05T06:57:22Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0170000.json: 5000 events (window total 709825), elapsed 34.0 min"
+  },
+  {
+   "time": "2026-12-05T06:57:34Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0175000.json: 5000 events (window total 709825), elapsed 34.3 min"
+  },
+  {
+   "time": "2026-12-05T06:57:48Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0180000.json: 5000 events (window total 709825), elapsed 34.5 min"
+  },
+  {
+   "time": "2026-12-05T06:57:59Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0185000.json: 5000 events (window total 709825), elapsed 34.7 min"
+  },
+  {
+   "time": "2026-12-05T06:58:12Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0190000.json: 5000 events (window total 709825), elapsed 34.9 min"
+  },
+  {
+   "time": "2026-12-05T06:58:23Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0195000.json: 5000 events (window total 709825), elapsed 35.1 min"
+  },
+  {
+   "time": "2026-12-05T06:58:34Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0200000.json: 5000 events (window total 709825), elapsed 35.3 min"
+  },
+  {
+   "time": "2026-12-05T06:58:45Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0205000.json: 5000 events (window total 709825), elapsed 35.4 min"
+  },
+  {
+   "time": "2026-12-05T06:58:59Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0210000.json: 5000 events (window total 709825), elapsed 35.7 min"
+  },
+  {
+   "time": "2026-12-05T06:59:13Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0215000.json: 5000 events (window total 709825), elapsed 35.9 min"
+  },
+  {
+   "time": "2026-12-05T06:59:27Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0220000.json: 5000 events (window total 709825), elapsed 36.1 min"
+  },
+  {
+   "time": "2026-12-05T06:59:39Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0225000.json: 5000 events (window total 709825), elapsed 36.3 min"
+  },
+  {
+   "time": "2026-12-05T06:59:51Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0230000.json: 5000 events (window total 709825), elapsed 36.5 min"
+  },
+  {
+   "time": "2026-12-05T07:00:12Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0235000.json: 5000 events (window total 709825), elapsed 36.9 min"
+  },
+  {
+   "time": "2026-12-05T07:00:41Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0240000.json: 5000 events (window total 709825), elapsed 37.4 min"
+  },
+  {
+   "time": "2026-12-05T07:01:21Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0245000.json: 5000 events (window total 709825), elapsed 38.0 min"
+  },
+  {
+   "time": "2026-12-05T07:01:47Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0250000.json: 5000 events (window total 709825), elapsed 38.5 min"
+  },
+  {
+   "time": "2026-12-05T07:04:05Z",
+   "step": "history",
+   "status": "retry",
+   "msg": "history_20260422_20260818_0255000.json attempt 1: HTTP Error 524: <none>"
+  },
+  {
+   "time": "2026-12-05T07:04:55Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0255000.json: 5000 events (window total 709825), elapsed 41.6 min"
+  },
+  {
+   "time": "2026-12-05T07:05:22Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0260000.json: 5000 events (window total 709825), elapsed 42.0 min"
+  },
+  {
+   "time": "2026-12-05T07:05:36Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0265000.json: 5000 events (window total 709825), elapsed 42.3 min"
+  },
+  {
+   "time": "2026-12-05T07:05:53Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0270000.json: 5000 events (window total 709825), elapsed 42.6 min"
+  },
+  {
+   "time": "2026-12-05T07:06:07Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0275000.json: 5000 events (window total 709825), elapsed 42.8 min"
+  },
+  {
+   "time": "2026-12-05T07:06:31Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0280000.json: 5000 events (window total 709825), elapsed 43.2 min"
+  },
+  {
+   "time": "2026-12-05T07:06:47Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0285000.json: 5000 events (window total 709825), elapsed 43.5 min"
+  },
+  {
+   "time": "2026-12-05T07:07:00Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0290000.json: 5000 events (window total 709825), elapsed 43.7 min"
+  },
+  {
+   "time": "2026-12-05T07:07:14Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0295000.json: 5000 events (window total 709825), elapsed 43.9 min"
+  },
+  {
+   "time": "2026-12-05T07:07:29Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0300000.json: 5000 events (window total 709825), elapsed 44.2 min"
+  },
+  {
+   "time": "2026-12-05T07:07:44Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0305000.json: 5000 events (window total 709825), elapsed 44.4 min"
+  },
+  {
+   "time": "2026-12-05T07:08:00Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0310000.json: 5000 events (window total 709825), elapsed 44.7 min"
+  },
+  {
+   "time": "2026-12-05T07:08:13Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0315000.json: 5000 events (window total 709825), elapsed 44.9 min"
+  },
+  {
+   "time": "2026-12-05T07:08:25Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0320000.json: 5000 events (window total 709825), elapsed 45.1 min"
+  },
+  {
+   "time": "2026-12-05T07:08:39Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0325000.json: 5000 events (window total 709825), elapsed 45.3 min"
+  },
+  {
+   "time": "2026-12-05T07:08:51Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0330000.json: 5000 events (window total 709825), elapsed 45.5 min"
+  },
+  {
+   "time": "2026-12-05T07:09:06Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0335000.json: 5000 events (window total 709825), elapsed 45.8 min"
+  },
+  {
+   "time": "2026-12-05T07:09:19Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0340000.json: 5000 events (window total 709825), elapsed 46.0 min"
+  },
+  {
+   "time": "2026-12-05T07:09:30Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0345000.json: 5000 events (window total 709825), elapsed 46.2 min"
+  },
+  {
+   "time": "2026-12-05T07:09:42Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0350000.json: 5000 events (window total 709825), elapsed 46.4 min"
+  },
+  {
+   "time": "2026-12-05T07:09:54Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0355000.json: 5000 events (window total 709825), elapsed 46.6 min"
+  },
+  {
+   "time": "2026-12-05T07:10:07Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0360000.json: 5000 events (window total 709825), elapsed 46.8 min"
+  },
+  {
+   "time": "2026-12-05T07:10:40Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0365000.json: 5000 events (window total 709825), elapsed 47.3 min"
+  },
+  {
+   "time": "2026-12-05T07:10:59Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0370000.json: 5000 events (window total 709825), elapsed 47.7 min"
+  },
+  {
+   "time": "2026-12-05T07:11:13Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0375000.json: 5000 events (window total 709825), elapsed 47.9 min"
+  },
+  {
+   "time": "2026-12-05T07:11:26Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0380000.json: 5000 events (window total 709825), elapsed 48.1 min"
+  },
+  {
+   "time": "2026-12-05T07:11:38Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0385000.json: 5000 events (window total 709825), elapsed 48.3 min"
+  },
+  {
+   "time": "2026-12-05T07:11:51Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0390000.json: 5000 events (window total 709825), elapsed 48.5 min"
+  },
+  {
+   "time": "2026-12-05T07:12:06Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0395000.json: 5000 events (window total 709825), elapsed 48.8 min"
+  },
+  {
+   "time": "2026-12-05T07:12:33Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0400000.json: 5000 events (window total 709825), elapsed 49.2 min"
+  },
+  {
+   "time": "2026-12-05T07:12:45Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0405000.json: 5000 events (window total 709825), elapsed 49.4 min"
+  },
+  {
+   "time": "2026-12-05T07:12:56Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0410000.json: 5000 events (window total 709825), elapsed 49.6 min"
+  },
+  {
+   "time": "2026-12-05T07:13:09Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0415000.json: 5000 events (window total 709825), elapsed 49.8 min"
+  },
+  {
+   "time": "2026-12-05T07:13:20Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0420000.json: 5000 events (window total 709825), elapsed 50.0 min"
+  },
+  {
+   "time": "2026-12-05T07:13:33Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0425000.json: 5000 events (window total 709825), elapsed 50.2 min"
+  },
+  {
+   "time": "2026-12-05T07:13:46Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0430000.json: 5000 events (window total 709825), elapsed 50.4 min"
+  },
+  {
+   "time": "2026-12-05T07:16:03Z",
+   "step": "history",
+   "status": "retry",
+   "msg": "history_20260422_20260818_0435000.json attempt 1: HTTP Error 524: <none>"
+  },
+  {
+   "time": "2026-12-05T07:16:40Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0435000.json: 5000 events (window total 709825), elapsed 53.3 min"
+  },
+  {
+   "time": "2026-12-05T07:16:53Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0440000.json: 5000 events (window total 709825), elapsed 53.6 min"
+  },
+  {
+   "time": "2026-12-05T07:17:13Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0445000.json: 5000 events (window total 709825), elapsed 53.9 min"
+  },
+  {
+   "time": "2026-12-05T07:17:24Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0450000.json: 5000 events (window total 709825), elapsed 54.1 min"
+  },
+  {
+   "time": "2026-12-05T07:18:01Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0455000.json: 5000 events (window total 709825), elapsed 54.7 min"
+  },
+  {
+   "time": "2026-12-05T07:18:16Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0460000.json: 5000 events (window total 709825), elapsed 55.0 min"
+  },
+  {
+   "time": "2026-12-05T07:18:29Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0465000.json: 5000 events (window total 709825), elapsed 55.2 min"
+  },
+  {
+   "time": "2026-12-05T07:18:43Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0470000.json: 5000 events (window total 709825), elapsed 55.4 min"
+  },
+  {
+   "time": "2026-12-05T07:18:55Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0475000.json: 5000 events (window total 709825), elapsed 55.6 min"
+  },
+  {
+   "time": "2026-12-05T07:19:08Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0480000.json: 5000 events (window total 709825), elapsed 55.8 min"
+  },
+  {
+   "time": "2026-12-05T07:19:21Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0485000.json: 5000 events (window total 709825), elapsed 56.0 min"
+  },
+  {
+   "time": "2026-12-05T07:19:37Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0490000.json: 5000 events (window total 709825), elapsed 56.3 min"
+  },
+  {
+   "time": "2026-12-05T07:19:50Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0495000.json: 5000 events (window total 709825), elapsed 56.5 min"
+  },
+  {
+   "time": "2026-12-05T07:20:03Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0500000.json: 5000 events (window total 709825), elapsed 56.7 min"
+  },
+  {
+   "time": "2026-12-05T07:20:24Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0505000.json: 5000 events (window total 709825), elapsed 57.1 min"
+  },
+  {
+   "time": "2026-12-05T07:20:39Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0510000.json: 5000 events (window total 709825), elapsed 57.3 min"
+  },
+  {
+   "time": "2026-12-05T07:20:54Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0515000.json: 5000 events (window total 709825), elapsed 57.6 min"
+  },
+  {
+   "time": "2026-12-05T07:21:08Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0520000.json: 5000 events (window total 709825), elapsed 57.8 min"
+  },
+  {
+   "time": "2026-12-05T07:21:23Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0525000.json: 5000 events (window total 709825), elapsed 58.1 min"
+  },
+  {
+   "time": "2026-12-05T07:21:36Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0530000.json: 5000 events (window total 709825), elapsed 58.3 min"
+  },
+  {
+   "time": "2026-12-05T07:21:49Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0535000.json: 5000 events (window total 709825), elapsed 58.5 min"
+  },
+  {
+   "time": "2026-12-05T07:22:00Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0540000.json: 5000 events (window total 709825), elapsed 58.7 min"
+  },
+  {
+   "time": "2026-12-05T07:22:11Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0545000.json: 5000 events (window total 709825), elapsed 58.9 min"
+  },
+  {
+   "time": "2026-12-05T07:22:24Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0550000.json: 5000 events (window total 709825), elapsed 59.1 min"
+  },
+  {
+   "time": "2026-12-05T07:22:36Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0555000.json: 5000 events (window total 709825), elapsed 59.3 min"
+  },
+  {
+   "time": "2026-12-05T07:22:49Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0560000.json: 5000 events (window total 709825), elapsed 59.5 min"
+  },
+  {
+   "time": "2026-12-05T07:23:00Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0565000.json: 5000 events (window total 709825), elapsed 59.7 min"
+  },
+  {
+   "time": "2026-12-05T07:23:24Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0570000.json: 5000 events (window total 709825), elapsed 60.1 min"
+  },
+  {
+   "time": "2026-12-05T07:23:24Z",
+   "step": "history",
+   "status": "stopped",
+   "msg": "time budget 60.0 min reached before history_20260422_20260818_0575000.json"
+  },
+  {
+   "time": "2026-12-05T07:23:24Z",
+   "step": "history",
+   "status": "timing",
+   "msg": "3604.4 s"
+  },
+  {
+   "time": "2026-12-05T09:59:44Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0575000.json: 5000 events (window total 709825), elapsed 0.2 min"
+  },
+  {
+   "time": "2026-12-05T09:59:58Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0580000.json: 5000 events (window total 709825), elapsed 0.4 min"
+  },
+  {
+   "time": "2026-12-05T10:00:38Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0585000.json: 5000 events (window total 709825), elapsed 1.1 min"
+  },
+  {
+   "time": "2026-12-05T10:00:53Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0590000.json: 5000 events (window total 709825), elapsed 1.4 min"
+  },
+  {
+   "time": "2026-12-05T10:01:37Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0595000.json: 5000 events (window total 709825), elapsed 2.1 min"
+  },
+  {
+   "time": "2026-12-05T10:02:04Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0600000.json: 5000 events (window total 709825), elapsed 2.5 min"
+  },
+  {
+   "time": "2026-12-05T10:02:15Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0605000.json: 5000 events (window total 709825), elapsed 2.7 min"
+  },
+  {
+   "time": "2026-12-05T10:02:33Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0610000.json: 5000 events (window total 709825), elapsed 3.0 min"
+  },
+  {
+   "time": "2026-12-05T10:02:45Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0615000.json: 5000 events (window total 709825), elapsed 3.2 min"
+  },
+  {
+   "time": "2026-12-05T10:03:01Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0620000.json: 5000 events (window total 709825), elapsed 3.5 min"
+  },
+  {
+   "time": "2026-12-05T10:03:17Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0625000.json: 5000 events (window total 709825), elapsed 3.8 min"
+  },
+  {
+   "time": "2026-12-05T10:03:30Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0630000.json: 5000 events (window total 709825), elapsed 4.0 min"
+  },
+  {
+   "time": "2026-12-05T10:03:43Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0635000.json: 5000 events (window total 709825), elapsed 4.2 min"
+  },
+  {
+   "time": "2026-12-05T10:04:01Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0640000.json: 5000 events (window total 709825), elapsed 4.5 min"
+  },
+  {
+   "time": "2026-12-05T10:04:31Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0645000.json: 5000 events (window total 709825), elapsed 5.0 min"
+  },
+  {
+   "time": "2026-12-05T10:04:43Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0650000.json: 5000 events (window total 709825), elapsed 5.2 min"
+  },
+  {
+   "time": "2026-12-05T10:04:55Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0655000.json: 5000 events (window total 709825), elapsed 5.4 min"
+  },
+  {
+   "time": "2026-12-05T10:05:27Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0660000.json: 5000 events (window total 709825), elapsed 5.9 min"
+  },
+  {
+   "time": "2026-12-05T10:05:41Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0665000.json: 5000 events (window total 709825), elapsed 6.2 min"
+  },
+  {
+   "time": "2026-12-05T10:05:56Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0670000.json: 5000 events (window total 709825), elapsed 6.4 min"
+  },
+  {
+   "time": "2026-12-05T10:06:07Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0675000.json: 5000 events (window total 709825), elapsed 6.6 min"
+  },
+  {
+   "time": "2026-12-05T10:06:25Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0680000.json: 5000 events (window total 709825), elapsed 6.9 min"
+  },
+  {
+   "time": "2026-12-05T10:06:37Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0685000.json: 5000 events (window total 709825), elapsed 7.1 min"
+  },
+  {
+   "time": "2026-12-05T10:06:48Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0690000.json: 5000 events (window total 709825), elapsed 7.3 min"
+  },
+  {
+   "time": "2026-12-05T10:07:00Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0695000.json: 5000 events (window total 709825), elapsed 7.5 min"
+  },
+  {
+   "time": "2026-12-05T10:07:13Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0700000.json: 5000 events (window total 709825), elapsed 7.7 min"
+  },
+  {
+   "time": "2026-12-05T10:07:28Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260422_20260818_0705000.json: 4825 events (window total 709825), elapsed 7.9 min"
+  },
+  {
+   "time": "2026-12-05T10:07:45Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0000000.json: 5000 events (window total 235170), elapsed 8.2 min"
+  },
+  {
+   "time": "2026-12-05T10:08:02Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0005000.json: 5000 events (window total 235170), elapsed 8.5 min"
+  },
+  {
+   "time": "2026-12-05T10:08:13Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0010000.json: 5000 events (window total 235170), elapsed 8.7 min"
+  },
+  {
+   "time": "2026-12-05T10:08:23Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0015000.json: 5000 events (window total 235170), elapsed 8.9 min"
+  },
+  {
+   "time": "2026-12-05T10:08:33Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0020000.json: 5000 events (window total 235170), elapsed 9.0 min"
+  },
+  {
+   "time": "2026-12-05T10:08:43Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0025000.json: 5000 events (window total 235170), elapsed 9.2 min"
+  },
+  {
+   "time": "2026-12-05T10:08:53Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0030000.json: 5000 events (window total 235170), elapsed 9.4 min"
+  },
+  {
+   "time": "2026-12-05T10:09:03Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0035000.json: 5000 events (window total 235170), elapsed 9.5 min"
+  },
+  {
+   "time": "2026-12-05T10:09:14Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0040000.json: 5000 events (window total 235170), elapsed 9.7 min"
+  },
+  {
+   "time": "2026-12-05T10:09:26Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0045000.json: 5000 events (window total 235170), elapsed 9.9 min"
+  },
+  {
+   "time": "2026-12-05T10:09:36Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0050000.json: 5000 events (window total 235170), elapsed 10.1 min"
+  },
+  {
+   "time": "2026-12-05T10:09:49Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0055000.json: 5000 events (window total 235170), elapsed 10.3 min"
+  },
+  {
+   "time": "2026-12-05T10:09:59Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0060000.json: 5000 events (window total 235170), elapsed 10.5 min"
+  },
+  {
+   "time": "2026-12-05T10:10:09Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0065000.json: 5000 events (window total 235170), elapsed 10.6 min"
+  },
+  {
+   "time": "2026-12-05T10:10:20Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0070000.json: 5000 events (window total 235170), elapsed 10.8 min"
+  },
+  {
+   "time": "2026-12-05T10:10:31Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0075000.json: 5000 events (window total 235170), elapsed 11.0 min"
+  },
+  {
+   "time": "2026-12-05T10:10:42Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0080000.json: 5000 events (window total 235170), elapsed 11.2 min"
+  },
+  {
+   "time": "2026-12-05T10:10:53Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0085000.json: 5000 events (window total 235170), elapsed 11.4 min"
+  },
+  {
+   "time": "2026-12-05T10:11:04Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0090000.json: 5000 events (window total 235170), elapsed 11.5 min"
+  },
+  {
+   "time": "2026-12-05T10:11:15Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0095000.json: 5000 events (window total 235170), elapsed 11.7 min"
+  },
+  {
+   "time": "2026-12-05T10:11:26Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0100000.json: 5000 events (window total 235170), elapsed 11.9 min"
+  },
+  {
+   "time": "2026-12-05T10:11:36Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0105000.json: 5000 events (window total 235170), elapsed 12.1 min"
+  },
+  {
+   "time": "2026-12-05T10:11:47Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0110000.json: 5000 events (window total 235170), elapsed 12.3 min"
+  },
+  {
+   "time": "2026-12-05T10:12:02Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0115000.json: 5000 events (window total 235170), elapsed 12.5 min"
+  },
+  {
+   "time": "2026-12-05T10:12:12Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0120000.json: 5000 events (window total 235170), elapsed 12.7 min"
+  },
+  {
+   "time": "2026-12-05T10:12:23Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0125000.json: 5000 events (window total 235170), elapsed 12.9 min"
+  },
+  {
+   "time": "2026-12-05T10:12:33Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0130000.json: 5000 events (window total 235170), elapsed 13.0 min"
+  },
+  {
+   "time": "2026-12-05T10:12:43Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0135000.json: 5000 events (window total 235170), elapsed 13.2 min"
+  },
+  {
+   "time": "2026-12-05T10:12:55Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0140000.json: 5000 events (window total 235170), elapsed 13.4 min"
+  },
+  {
+   "time": "2026-12-05T10:13:05Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0145000.json: 5000 events (window total 235170), elapsed 13.6 min"
+  },
+  {
+   "time": "2026-12-05T10:13:15Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0150000.json: 5000 events (window total 235170), elapsed 13.7 min"
+  },
+  {
+   "time": "2026-12-05T10:13:25Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0155000.json: 5000 events (window total 235170), elapsed 13.9 min"
+  },
+  {
+   "time": "2026-12-05T10:13:35Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0160000.json: 5000 events (window total 235170), elapsed 14.1 min"
+  },
+  {
+   "time": "2026-12-05T10:13:45Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0165000.json: 5000 events (window total 235170), elapsed 14.2 min"
+  },
+  {
+   "time": "2026-12-05T10:13:56Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0170000.json: 5000 events (window total 235170), elapsed 14.4 min"
+  },
+  {
+   "time": "2026-12-05T10:14:07Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0175000.json: 5000 events (window total 235170), elapsed 14.6 min"
+  },
+  {
+   "time": "2026-12-05T10:14:17Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0180000.json: 5000 events (window total 235170), elapsed 14.8 min"
+  },
+  {
+   "time": "2026-12-05T10:14:27Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0185000.json: 5000 events (window total 235170), elapsed 14.9 min"
+  },
+  {
+   "time": "2026-12-05T10:14:37Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0190000.json: 5000 events (window total 235170), elapsed 15.1 min"
+  },
+  {
+   "time": "2026-12-05T10:14:48Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0195000.json: 5000 events (window total 235170), elapsed 15.3 min"
+  },
+  {
+   "time": "2026-12-05T10:14:59Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0200000.json: 5000 events (window total 235170), elapsed 15.5 min"
+  },
+  {
+   "time": "2026-12-05T10:15:16Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0205000.json: 5000 events (window total 235170), elapsed 15.7 min"
+  },
+  {
+   "time": "2026-12-05T10:15:26Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0210000.json: 5000 events (window total 235170), elapsed 15.9 min"
+  },
+  {
+   "time": "2026-12-05T10:15:37Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0215000.json: 5000 events (window total 235170), elapsed 16.1 min"
+  },
+  {
+   "time": "2026-12-05T10:15:51Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0220000.json: 5000 events (window total 235170), elapsed 16.3 min"
+  },
+  {
+   "time": "2026-12-05T10:16:02Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0225000.json: 5000 events (window total 235170), elapsed 16.5 min"
+  },
+  {
+   "time": "2026-12-05T10:16:17Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0230000.json: 5000 events (window total 235170), elapsed 16.8 min"
+  },
+  {
+   "time": "2026-12-05T10:16:27Z",
+   "step": "history",
+   "status": "ok",
+   "msg": "history_20260819_20261130_0235000.json: 170 events (window total 235170), elapsed 16.9 min"
+  },
+  {
+   "time": "2026-12-05T10:16:27Z",
+   "step": "history",
+   "status": "done",
+   "msg": "all windows fetched in 16.9 min"
+  },
+  {
+   "time": "2026-12-05T10:16:27Z",
+   "step": "history",
+   "status": "timing",
+   "msg": "1016.0 s"
+  }
+ ]
+}

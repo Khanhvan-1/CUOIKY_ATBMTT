@@ -1,0 +1,4 @@
+﻿cohort,candidate_count,positive_count,status
+all_candidates,68286,24,ok
+unknown_at_cutoff,68032,24,ok
+not_modified_after_cutoff,56955,0,not_evaluable_no_positive_labels

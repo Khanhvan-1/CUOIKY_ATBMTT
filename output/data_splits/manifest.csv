@@ -1,0 +1,4 @@
+split,file,first_cutoff,last_cutoff,rows,positive_rows,unique_cves,unique_positive_cves
+train,train.csv.gz,2025-02-01,2025-10-01,177289,86,35410,52
+validation,validation.csv.gz,2026-01-01,2026-03-01,157240,75,56939,41
+test,test.csv.gz,2026-06-01,2026-09-01,358813,92,105822,54

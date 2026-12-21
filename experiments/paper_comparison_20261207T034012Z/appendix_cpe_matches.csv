@@ -1,0 +1,9 @@
+paper_sample,cpe,versioned,cves_found_2023_2026,in_kev,cve_ids,note
+sample 1,cpe:/a:microsoft:internet_information_services:10.0,True,0,0,,
+sample 1,cpe:/a:jquery:jquery,False,0,0,,"nonversioned: omitted, same rule as the paper"
+sample 1,cpe:/o:microsoft:windows,False,0,0,,"nonversioned: omitted, same rule as the paper"
+sample 1,cpe:/a:getbootstrap:bootstrap,False,0,0,,"nonversioned: omitted, same rule as the paper"
+sample 1,cpe:/a:microsoft:internet_information_services,False,0,0,,"nonversioned: omitted, same rule as the paper"
+sample 2,cpe:/o:microsoft:windows,False,0,0,,"nonversioned: omitted, same rule as the paper"
+sample 2,cpe:/a:microsoft:internet_information_services:7.5,True,0,0,,
+sample 2,cpe:/a:microsoft:internet_information_services,False,0,0,,"nonversioned: omitted, same rule as the paper"

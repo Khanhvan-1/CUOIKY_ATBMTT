@@ -1,0 +1,344 @@
+{
+ "files": {
+  "epss/epss_scores-2025-01-01.csv.gz": {
+   "source_url": "https://epss.empiricalsecurity.com/epss_scores-2025-01-01.csv.gz",
+   "date_utc": "2025-01-01",
+   "downloaded_utc": "2026-12-05T06:23:24Z"
+  },
+  "epss/epss_scores-2025-02-01.csv.gz": {
+   "source_url": "https://epss.empiricalsecurity.com/epss_scores-2025-02-01.csv.gz",
+   "date_utc": "2025-02-01",
+   "downloaded_utc": "2026-12-05T06:23:29Z"
+  },
+  "epss/epss_scores-2025-03-01.csv.gz": {
+   "source_url": "https://epss.empiricalsecurity.com/epss_scores-2025-03-01.csv.gz",
+   "date_utc": "2025-03-01",
+   "downloaded_utc": "2026-12-05T06:23:34Z"
+  },
+  "epss/epss_scores-2025-04-01.csv.gz": {
+   "source_url": "https://epss.empiricalsecurity.com/epss_scores-2025-04-01.csv.gz",
+   "date_utc": "2025-04-01",
+   "downloaded_utc": "2026-12-05T06:23:41Z"
+  },
+  "epss/epss_scores-2025-05-01.csv.gz": {
+   "source_url": "https://epss.empiricalsecurity.com/epss_scores-2025-05-01.csv.gz",
+   "date_utc": "2025-05-01",
+   "downloaded_utc": "2026-12-05T06:23:46Z"
+  },
+  "epss/epss_scores-2025-06-01.csv.gz": {
+   "source_url": "https://epss.empiricalsecurity.com/epss_scores-2025-06-01.csv.gz",
+   "date_utc": "2025-06-01",
+   "downloaded_utc": "2026-12-05T06:23:50Z"
+  },
+  "epss/epss_scores-2025-07-01.csv.gz": {
+   "source_url": "https://epss.empiricalsecurity.com/epss_scores-2025-07-01.csv.gz",
+   "date_utc": "2025-07-01",
+   "downloaded_utc": "2026-12-05T06:23:55Z"
+  },
+  "epss/epss_scores-2025-08-01.csv.gz": {
+   "source_url": "https://epss.empiricalsecurity.com/epss_scores-2025-08-01.csv.gz",
+   "date_utc": "2025-08-01",
+   "downloaded_utc": "2026-12-05T06:23:59Z"
+  },
+  "epss/epss_scores-2025-09-01.csv.gz": {
+   "source_url": "https://epss.empiricalsecurity.com/epss_scores-2025-09-01.csv.gz",
+   "date_utc": "2025-09-01",
+   "downloaded_utc": "2026-12-05T06:24:03Z"
+  },
+  "epss/epss_scores-2025-10-01.csv.gz": {
+   "source_url": "https://epss.empiricalsecurity.com/epss_scores-2025-10-01.csv.gz",
+   "date_utc": "2025-10-01",
+   "downloaded_utc": "2026-12-05T06:24:09Z"
+  },
+  "epss/epss_scores-2025-11-01.csv.gz": {
+   "source_url": "https://epss.empiricalsecurity.com/epss_scores-2025-11-01.csv.gz",
+   "date_utc": "2025-11-01",
+   "downloaded_utc": "2026-12-05T06:24:13Z"
+  },
+  "epss/epss_scores-2025-12-01.csv.gz": {
+   "source_url": "https://epss.empiricalsecurity.com/epss_scores-2025-12-01.csv.gz",
+   "date_utc": "2025-12-01",
+   "downloaded_utc": "2026-12-05T06:24:17Z"
+  },
+  "epss/epss_scores-2026-01-01.csv.gz": {
+   "source_url": "https://epss.empiricalsecurity.com/epss_scores-2026-01-01.csv.gz",
+   "date_utc": "2026-01-01",
+   "downloaded_utc": "2026-12-05T06:24:23Z"
+  },
+  "epss/epss_scores-2026-02-01.csv.gz": {
+   "source_url": "https://epss.empiricalsecurity.com/epss_scores-2026-02-01.csv.gz",
+   "date_utc": "2026-02-01",
+   "downloaded_utc": "2026-12-05T06:24:27Z"
+  },
+  "epss/epss_scores-2026-03-01.csv.gz": {
+   "source_url": "https://epss.empiricalsecurity.com/epss_scores-2026-03-01.csv.gz",
+   "date_utc": "2026-03-01",
+   "downloaded_utc": "2026-12-05T06:24:32Z"
+  },
+  "epss/epss_scores-2026-04-01.csv.gz": {
+   "source_url": "https://epss.empiricalsecurity.com/epss_scores-2026-04-01.csv.gz",
+   "date_utc": "2026-04-01",
+   "downloaded_utc": "2026-12-05T06:24:41Z"
+  },
+  "epss/epss_scores-2026-05-01.csv.gz": {
+   "source_url": "https://epss.empiricalsecurity.com/epss_scores-2026-05-01.csv.gz",
+   "date_utc": "2026-05-01",
+   "downloaded_utc": "2026-12-05T06:24:45Z"
+  },
+  "epss/epss_scores-2026-06-01.csv.gz": {
+   "source_url": "https://epss.empiricalsecurity.com/epss_scores-2026-06-01.csv.gz",
+   "date_utc": "2026-06-01",
+   "downloaded_utc": "2026-12-05T06:24:51Z"
+  },
+  "epss/epss_scores-2026-07-01.csv.gz": {
+   "source_url": "https://epss.empiricalsecurity.com/epss_scores-2026-07-01.csv.gz",
+   "date_utc": "2026-07-01",
+   "downloaded_utc": "2026-12-05T06:24:59Z"
+  },
+  "epss/epss_scores-2026-08-01.csv.gz": {
+   "source_url": "https://epss.empiricalsecurity.com/epss_scores-2026-08-01.csv.gz",
+   "date_utc": "2026-08-01",
+   "downloaded_utc": "2026-12-05T06:25:04Z"
+  },
+  "epss/epss_scores-2026-09-01.csv.gz": {
+   "source_url": "https://epss.empiricalsecurity.com/epss_scores-2026-09-01.csv.gz",
+   "date_utc": "2026-09-01",
+   "downloaded_utc": "2026-12-05T06:25:18Z"
+  },
+  "epss/epss_scores-2026-10-01.csv.gz": {
+   "source_url": "https://epss.empiricalsecurity.com/epss_scores-2026-10-01.csv.gz",
+   "date_utc": "2026-10-01",
+   "downloaded_utc": "2026-12-05T06:25:25Z"
+  },
+  "epss/epss_scores-2026-11-01.csv.gz": {
+   "source_url": "https://epss.empiricalsecurity.com/epss_scores-2026-11-01.csv.gz",
+   "date_utc": "2026-11-01",
+   "downloaded_utc": "2026-12-05T06:26:41Z"
+  },
+  "nvd/nvdcve-2.0-2023.json.gz": {
+   "source_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2023.json.gz",
+   "date_utc": "2026-12-05T06:26:51Z",
+   "downloaded_utc": "2026-12-05T06:26:51Z"
+  },
+  "nvd/nvdcve-2.0-2024.json.gz": {
+   "source_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2024.json.gz",
+   "date_utc": "2026-12-05T06:27:24Z",
+   "downloaded_utc": "2026-12-05T06:27:24Z"
+  },
+  "kev-data": {
+   "source_url": "https://github.com/cisagov/kev-data",
+   "date_utc": "2026-12-05T06:27:36Z",
+   "downloaded_utc": "2026-12-05T06:27:36Z"
+  },
+  "exploitdb/files_exploits.csv": {
+   "source_url": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/files_exploits.csv",
+   "date_utc": "2026-12-05T06:27:40Z",
+   "downloaded_utc": "2026-12-05T06:27:40Z"
+  },
+  "metasploit/modules_metadata_base.json": {
+   "source_url": "https://raw.githubusercontent.com/rapid7/metasploit-framework/master/db/modules_metadata_base.json",
+   "date_utc": "2026-12-05T06:27:45Z",
+   "downloaded_utc": "2026-12-05T06:27:45Z"
+  }
+ },
+ "events": [
+  {
+   "time": "2026-12-05T06:23:24Z",
+   "step": "epss",
+   "status": "ok",
+   "msg": "2025-01-01 <- https://epss.empiricalsecurity.com/epss_scores-2025-01-01.csv.gz"
+  },
+  {
+   "time": "2026-12-05T06:23:29Z",
+   "step": "epss",
+   "status": "ok",
+   "msg": "2025-02-01 <- https://epss.empiricalsecurity.com/epss_scores-2025-02-01.csv.gz"
+  },
+  {
+   "time": "2026-12-05T06:23:34Z",
+   "step": "epss",
+   "status": "ok",
+   "msg": "2025-03-01 <- https://epss.empiricalsecurity.com/epss_scores-2025-03-01.csv.gz"
+  },
+  {
+   "time": "2026-12-05T06:23:41Z",
+   "step": "epss",
+   "status": "ok",
+   "msg": "2025-04-01 <- https://epss.empiricalsecurity.com/epss_scores-2025-04-01.csv.gz"
+  },
+  {
+   "time": "2026-12-05T06:23:46Z",
+   "step": "epss",
+   "status": "ok",
+   "msg": "2025-05-01 <- https://epss.empiricalsecurity.com/epss_scores-2025-05-01.csv.gz"
+  },
+  {
+   "time": "2026-12-05T06:23:50Z",
+   "step": "epss",
+   "status": "ok",
+   "msg": "2025-06-01 <- https://epss.empiricalsecurity.com/epss_scores-2025-06-01.csv.gz"
+  },
+  {
+   "time": "2026-12-05T06:23:55Z",
+   "step": "epss",
+   "status": "ok",
+   "msg": "2025-07-01 <- https://epss.empiricalsecurity.com/epss_scores-2025-07-01.csv.gz"
+  },
+  {
+   "time": "2026-12-05T06:23:59Z",
+   "step": "epss",
+   "status": "ok",
+   "msg": "2025-08-01 <- https://epss.empiricalsecurity.com/epss_scores-2025-08-01.csv.gz"
+  },
+  {
+   "time": "2026-12-05T06:24:03Z",
+   "step": "epss",
+   "status": "ok",
+   "msg": "2025-09-01 <- https://epss.empiricalsecurity.com/epss_scores-2025-09-01.csv.gz"
+  },
+  {
+   "time": "2026-12-05T06:24:09Z",
+   "step": "epss",
+   "status": "ok",
+   "msg": "2025-10-01 <- https://epss.empiricalsecurity.com/epss_scores-2025-10-01.csv.gz"
+  },
+  {
+   "time": "2026-12-05T06:24:13Z",
+   "step": "epss",
+   "status": "ok",
+   "msg": "2025-11-01 <- https://epss.empiricalsecurity.com/epss_scores-2025-11-01.csv.gz"
+  },
+  {
+   "time": "2026-12-05T06:24:17Z",
+   "step": "epss",
+   "status": "ok",
+   "msg": "2025-12-01 <- https://epss.empiricalsecurity.com/epss_scores-2025-12-01.csv.gz"
+  },
+  {
+   "time": "2026-12-05T06:24:23Z",
+   "step": "epss",
+   "status": "ok",
+   "msg": "2026-01-01 <- https://epss.empiricalsecurity.com/epss_scores-2026-01-01.csv.gz"
+  },
+  {
+   "time": "2026-12-05T06:24:27Z",
+   "step": "epss",
+   "status": "ok",
+   "msg": "2026-02-01 <- https://epss.empiricalsecurity.com/epss_scores-2026-02-01.csv.gz"
+  },
+  {
+   "time": "2026-12-05T06:24:32Z",
+   "step": "epss",
+   "status": "ok",
+   "msg": "2026-03-01 <- https://epss.empiricalsecurity.com/epss_scores-2026-03-01.csv.gz"
+  },
+  {
+   "time": "2026-12-05T06:24:41Z",
+   "step": "epss",
+   "status": "ok",
+   "msg": "2026-04-01 <- https://epss.empiricalsecurity.com/epss_scores-2026-04-01.csv.gz"
+  },
+  {
+   "time": "2026-12-05T06:24:45Z",
+   "step": "epss",
+   "status": "ok",
+   "msg": "2026-05-01 <- https://epss.empiricalsecurity.com/epss_scores-2026-05-01.csv.gz"
+  },
+  {
+   "time": "2026-12-05T06:24:51Z",
+   "step": "epss",
+   "status": "ok",
+   "msg": "2026-06-01 <- https://epss.empiricalsecurity.com/epss_scores-2026-06-01.csv.gz"
+  },
+  {
+   "time": "2026-12-05T06:24:59Z",
+   "step": "epss",
+   "status": "ok",
+   "msg": "2026-07-01 <- https://epss.empiricalsecurity.com/epss_scores-2026-07-01.csv.gz"
+  },
+  {
+   "time": "2026-12-05T06:25:04Z",
+   "step": "epss",
+   "status": "ok",
+   "msg": "2026-08-01 <- https://epss.empiricalsecurity.com/epss_scores-2026-08-01.csv.gz"
+  },
+  {
+   "time": "2026-12-05T06:25:18Z",
+   "step": "epss",
+   "status": "ok",
+   "msg": "2026-09-01 <- https://epss.empiricalsecurity.com/epss_scores-2026-09-01.csv.gz"
+  },
+  {
+   "time": "2026-12-05T06:25:25Z",
+   "step": "epss",
+   "status": "ok",
+   "msg": "2026-10-01 <- https://epss.empiricalsecurity.com/epss_scores-2026-10-01.csv.gz"
+  },
+  {
+   "time": "2026-12-05T06:26:41Z",
+   "step": "epss",
+   "status": "ok",
+   "msg": "2026-11-01 <- https://epss.empiricalsecurity.com/epss_scores-2026-11-01.csv.gz"
+  },
+  {
+   "time": "2026-12-05T06:26:42Z",
+   "step": "epss",
+   "status": "timing",
+   "msg": "203.2 s"
+  },
+  {
+   "time": "2026-12-05T06:26:51Z",
+   "step": "nvd",
+   "status": "ok",
+   "msg": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2023.json.gz"
+  },
+  {
+   "time": "2026-12-05T06:27:24Z",
+   "step": "nvd",
+   "status": "ok",
+   "msg": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2024.json.gz"
+  },
+  {
+   "time": "2026-12-05T06:27:31Z",
+   "step": "nvd",
+   "status": "timing",
+   "msg": "48.6 s"
+  },
+  {
+   "time": "2026-12-05T06:27:36Z",
+   "step": "kev",
+   "status": "ok",
+   "msg": "git clone https://github.com/cisagov/kev-data"
+  },
+  {
+   "time": "2026-12-05T06:27:36Z",
+   "step": "kev",
+   "status": "timing",
+   "msg": "4.7 s"
+  },
+  {
+   "time": "2026-12-05T06:27:40Z",
+   "step": "exploitdb",
+   "status": "ok",
+   "msg": "https://gitlab.com/exploit-database/exploitdb/-/raw/main/files_exploits.csv"
+  },
+  {
+   "time": "2026-12-05T06:27:40Z",
+   "step": "exploitdb",
+   "status": "timing",
+   "msg": "5.0 s"
+  },
+  {
+   "time": "2026-12-05T06:27:45Z",
+   "step": "metasploit",
+   "status": "ok",
+   "msg": "https://raw.githubusercontent.com/rapid7/metasploit-framework/master/db/modules_metadata_base.json"
+  },
+  {
+   "time": "2026-12-05T06:27:45Z",
+   "step": "metasploit",
+   "status": "timing",
+   "msg": "4.2 s"
+  }
+ ]
+}

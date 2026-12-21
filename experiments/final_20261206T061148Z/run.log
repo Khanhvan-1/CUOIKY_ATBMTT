@@ -1,0 +1,48 @@
+[06:11:55] unit tests exit code 0
+[06:11:55] building point-in-time panel ...
+[06:11:55] Loading KEV / Exploit-DB / Metasploit ...
+[06:11:55] Building NVD score lookup and snapshot table ...
+[06:12:03]   snapshot feed data/extra/nvd/nvdcve-2.0-2023.json.gz: lookup size 1632
+[06:12:11]   snapshot feed data/extra/nvd/nvdcve-2.0-2024.json.gz: lookup size 2927
+[06:12:18]   snapshot feed data/nvd/raw/nvdcve-2.0-2025.json: lookup size 4739
+[06:12:29]   snapshot feed data/nvd/raw/nvdcve-2.0-2026.json: lookup size 6602
+[06:12:29] History complete until 2026-11-30 23:59:59.999000+00:00; cutoffs used 21; dropped []
+[06:12:29]   replay 1/241 files, 1838 CVEs, last 2025-01-14 17:15:15.200000+00:00
+[06:12:32]   cutoff 2025-02-01: rows 4292, main 4284, pos90 7
+[06:12:35]   cutoff 2025-03-01: rows 7979, main 7958, pos90 6
+[06:12:39]   cutoff 2025-04-01: rows 12012, main 11969, pos90 5
+[06:12:43]   cutoff 2025-05-01: rows 16017, main 15962, pos90 8
+[06:12:46]   cutoff 2025-06-01: rows 19998, main 19927, pos90 9
+[06:12:51]   cutoff 2025-07-01: rows 23668, main 23585, pos90 8
+[06:12:54]   cutoff 2025-08-01: rows 27447, main 27349, pos90 10
+[06:12:56]   cutoff 2025-09-01: rows 31077, main 30971, pos90 15
+[06:12:59]   cutoff 2025-10-01: rows 35403, main 35284, pos90 18
+[06:13:01]   cutoff 2025-11-01: rows 39681, main 39543, pos90 10
+[06:13:04]   cutoff 2025-12-01: rows 42697, main 42549, pos90 9
+[06:13:07]   cutoff 2026-01-01: rows 48185, main 48020, pos90 21
+[06:13:10]   cutoff 2026-02-01: rows 52493, main 52314, pos90 27
+[06:13:13]   cutoff 2026-03-01: rows 57105, main 56906, pos90 27
+[06:13:13]   replay 41/241 files, 64541 CVEs, last 2026-03-24 21:16:27.203000+00:00
+[06:13:16]   cutoff 2026-04-01: rows 63350, main 63130, pos90 15
+[06:13:21]   cutoff 2026-05-01: rows 69161, main 68919, pos90 6
+[06:13:26]   cutoff 2026-06-01: rows 76108, main 75850, pos90 15
+[06:13:26]   replay 81/241 files, 83118 CVEs, last 2026-06-16 22:42:02.463000+00:00
+[06:13:28]   replay 121/241 files, 83118 CVEs, last 2026-06-17 05:11:48.953000+00:00
+[06:13:29]   replay 161/241 files, 83118 CVEs, last 2026-06-17 09:43:10.453000+00:00
+[06:13:34]   cutoff 2026-06-18: rows 80492, main 80221, pos90 21
+[06:13:38]   cutoff 2026-07-01: rows 84029, main 83750, pos90 25
+[06:13:43]   cutoff 2026-08-01: rows 93788, main 93485, pos90 26
+[06:13:48]   cutoff 2026-09-01: rows 106056, main 105728, pos90 26
+[06:13:48]   replay 201/241 files, 116944 CVEs, last 2026-09-15 20:17:47.433000+00:00
+[06:13:52]   replay 241/241 files, 160041 CVEs, last 2026-11-30 23:58:35.910000+00:00
+[06:13:56]   legacy cutoff 2026-06-01: rows 61253, pos90 3
+[06:13:58]   legacy cutoff 2026-07-01: rows 61253, pos90 2
+[06:14:01]   legacy cutoff 2026-08-01: rows 61253, pos90 2
+[06:14:04]   legacy cutoff 2026-09-01: rows 61253, pos90 4
+[06:14:08] Splits: {'train': ('2025-02-01', '2025-10-01', 9), 'validation': ('2026-01-01', '2026-03-01', 3), 'test': ('2026-06-01', '2026-09-01', 4), 'all': ('2025-02-01', '2026-09-01', 20)}
+[06:14:55]   tuned CVSS_EPSS_W {'w_cvss': 0.0}  CVSS_EPSS_EXPL_W {'w_cvss': 0.1, 'w_epss': 0.8, 'w_expl': 0.1}
+[06:15:01]   tuned LR: {'C': 0.01}
+[06:15:12]   tuned GBM: {'learning_rate': 0.05, 'max_depth': 3, 'max_iter': 200}
+[06:15:18]   frozen parameters written; evaluating on test
+[06:20:07] figures: ['fig_ablation.png', 'fig_architecture.png', 'fig_confusion_tau.png', 'fig_cvss_leakage.png', 'fig_dataset_cutoffs.png', 'fig_decision_curve.png', 'fig_eda_distributions.png', 'fig_reliability.png', 'fig_seed_boxplot.png', 'fig_shap_summary.png', 'fig_stability_cutoffs.png', 'fig_test_results.png', 'fig_vendor_risk.png']
+[06:20:20] done in 512.4 s -> D:\ATHTTT\GK\DT137\experiments\final_20261206T061148Z

@@ -1,0 +1,49 @@
+{
+  "dataset_name": "DT137-PIT-2025-2026",
+  "description": "Point-in-time CVE prioritisation panel: monthly cutoffs, CVE state replayed forward from the NVD CVE Change History API, EPSS snapshot of the cutoff date, KEV/Exploit-DB/Metasploit evidence dated before the cutoff, label = added to CISA KEV within the window after the cutoff.",
+  "universe": "CVEs whose 'New CVE Received' NVD history event is on or after 2025-01-01T00:00Z and before the cutoff (full life visible in the change history).",
+  "cutoffs": {"first": "2025-02-01", "last": "2026-09-01", "day_of_month": 1},
+  "label_windows_days": {"primary": 90, "sensitivity": 180},
+  "midterm_cutoff": {"instant": "2026-06-18T00:00:00Z", "epss_dir": "data/epss/historical", "epss_date": "2026-06-17",
+                     "candidates": "experiments/final_run/candidates.csv", "label_end": "2026-09-24",
+                     "note": "Benchmark dataset 3: the midterm cohort (cutoff end of 2026-06-17) with features rebuilt point-in-time."},
+  "sensitivity_180_cutoffs": ["2026-04-01", "2026-06-01"],
+  "split": {
+    "train": ["2025-02-01", "2025-10-01"],
+    "validation": ["2026-01-01", "2026-03-01"],
+    "test": ["2026-06-01", "2026-09-01"],
+    "note": "Gaps (2025-11/12, 2026-04/05) are embargo months so that no training label window (90 d) overlaps a later split's first cutoff."
+  },
+  "sources": {
+    "nvd_history_dir": "data/extra/nvd_history",
+    "nvd_snapshots": ["data/nvd/raw/nvdcve-2.0-2025.json", "data/nvd/raw/nvdcve-2.0-2026.json"],
+    "nvd_lookup_feeds": ["data/extra/nvd/nvdcve-2.0-2023.json.gz", "data/extra/nvd/nvdcve-2.0-2024.json.gz"],
+    "epss_dir": "data/extra/epss",
+    "kev": "data/extra/kev-data/known_exploited_vulnerabilities.csv",
+    "exploitdb": "data/extra/exploitdb/files_exploits.csv",
+    "metasploit": "data/extra/metasploit/modules_metadata_base.json"
+  },
+  "budgets": [0.01, 0.05, 0.10],
+  "k_values": [10, 25, 50, 100],
+  "primary_budget": 0.05,
+  "bootstrap": {"resamples": 2000, "seed": 20261205, "stratified": true},
+  "model_seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+  "negative_sampling_rate": 0.2,
+  "tie_break_seed": 42,
+  "grid_step": 0.05,
+  "shimizu_hashimoto": {"epss_threshold": 0.088, "cvss_threshold": 7.0},
+  "lr_C_grid": [0.01, 0.1, 1.0, 10.0],
+  "gbm_grid": {"learning_rate": [0.05, 0.1], "max_depth": [3, 6], "max_iter": [200]},
+  "calibration_bins": 10,
+  "feature_groups": {
+    "cvss": ["cvss", "has_cvss", "cvss_v4", "av_network", "ac_low", "pr_none", "ui_none", "cvss_nvd_source"],
+    "epss": ["epss", "epss_pct", "epss_delta"],
+    "exploit": ["edb_before", "msf_before", "exploit_ref"],
+    "meta": ["age_days", "n_refs", "nvd_analyzed"]
+  },
+  "excluded_feature_groups": {
+    "ssvc": {"columns": ["has_ssvc", "ssvc_exploitation", "ssvc_automatable", "ssvc_total"],
+             "reason": "CISA-ADP SSVC first appears in the NVD change history on 2026-06-17 (bulk update); it is 0 for every training/validation cutoff, so it cannot be learned point-in-time. Kept in the panel for description only."}
+  },
+  "paper_fig21": {"mean": 0.586, "median": 0.0817, "units": 1003, "unit_name": "county"}
+}

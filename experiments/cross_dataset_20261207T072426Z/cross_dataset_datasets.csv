@@ -1,0 +1,6 @@
+dataset,description,cutoffs,rows,cves,positives,positive_cves
+D1,"DT137-PIT test 2026-06…09, nhãn vào KEV trong 90 ngày (tập chính)",4,358813,105822,92,54
+D2,"DT137-PIT 2026-04…06, nhãn vào KEV trong 180 ngày",3,207899,75880,64,41
+D3,"Bộ giữa kỳ 17/06/2026, nhãn vào KEV sau mốc (đến 24/09/2026)",1,68032,68032,24,24
+D4,"CVE công bố 2023–2024 (feed NVD 2023/2024) tại 4 mốc test, nhãn KEV 90 ngày; mô hình dùng 12 đặc trưng chung",4,243770,60944,11,7
+D5,"DT137-PIT 2026-06…2026-08, CVE chưa có exploit; nhãn = có exploit công khai trên Exploit-DB trong 90 ngày (Exploit-DB tới 11/11/2026)",3,201326,76059,52,39

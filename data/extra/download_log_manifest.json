@@ -1,0 +1,29 @@
+{
+ "files": {},
+ "events": [
+  {
+   "time": "2026-12-05T07:24:16Z",
+   "step": "manifest",
+   "status": "ok",
+   "msg": "194 rows -> D:\\ATHTTT\\GK\\DT137\\data\\extra\\extra_manifest.csv"
+  },
+  {
+   "time": "2026-12-05T07:24:16Z",
+   "step": "manifest",
+   "status": "timing",
+   "msg": "30.1 s"
+  },
+  {
+   "time": "2026-12-05T10:21:04Z",
+   "step": "manifest",
+   "status": "ok",
+   "msg": "269 rows -> D:\\ATHTTT\\GK\\DT137\\data\\extra\\extra_manifest.csv"
+  },
+  {
+   "time": "2026-12-05T10:21:04Z",
+   "step": "manifest",
+   "status": "timing",
+   "msg": "24.7 s"
+  }
+ ]
+}

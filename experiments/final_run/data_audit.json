@@ -1,0 +1,37 @@
+{
+  "raw_unique_nvd": 108481,
+  "duplicate_nvd": 0,
+  "candidate_count": 68286,
+  "future_kev_count": 24,
+  "historical_kev_count": 254,
+  "modified_after_cutoff": 11331,
+  "future_modified": 24,
+  "excluded_count": 40195,
+  "exclusion_reasons": {
+    "rejected_cve": 2190,
+    "published_after_cutoff": 37252,
+    "missing_epss": 306,
+    "missing_or_invalid_cvss": 447
+  },
+  "cvss_versions": {
+    "3.1": 46657,
+    "4.0": 20951,
+    "3.0": 678
+  },
+  "nvd_metadata": [
+    {
+      "file": "data/nvd/raw/nvdcve-2.0-2025.json",
+      "timestamp": "2026-09-25T03:00:50.166646",
+      "version": "2.0",
+      "totalResults": 45311
+    },
+    {
+      "file": "data/nvd/raw/nvdcve-2.0-2026.json",
+      "timestamp": "2026-09-24T03:00:01.7325946",
+      "version": "2.0",
+      "totalResults": 63170
+    }
+  ],
+  "epss_metadata": "#model_version:v2026.06.15,score_date:2026-06-17T12:03:21Z",
+  "download_date": "Not recorded in original project; feed timestamps are not download dates."
+}

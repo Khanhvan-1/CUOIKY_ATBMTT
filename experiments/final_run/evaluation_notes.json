@@ -1,0 +1,9 @@
+{
+  "score_feature": "Weighted policies use EPSS percentile. CVSS_X_EPSS uses EPSS probability and normalized CVSS as a paper-inspired CVE-level adaptation.",
+  "seeds": "Tie-breaking sensitivity only; not independent datasets or CV runs",
+  "label": "Addition to KEV within the configured interval, not verified absence/presence of all exploitation",
+  "uncertainty": "Wilson intervals per seed; no pooling seeds as independent CVEs. Exact paired tests use observed positive CVEs as units. CVEs may be dependent; p-values are exploratory. Holm correction includes every emitted paired comparison.",
+  "temporal_limit": "Current NVD CVSS cannot establish point-in-time severity. lastModified is a record timestamp, not a CVSS-specific timestamp.",
+  "ablation": "Compare CVSS_EPSS_625_375 to CVSS_EPSS_KEV to preserve the 5:3 non-KEV weight ratio. unknown_at_cutoff removes known KEV from the candidate queue.",
+  "posthoc": "Policies and success criteria documented during repair after old results were visible; no claim of preregistration."
+}

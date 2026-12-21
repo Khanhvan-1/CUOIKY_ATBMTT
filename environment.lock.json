@@ -1,0 +1,8 @@
+{
+  "implementation": "CPython",
+  "tested_version": "3.12.14",
+  "supported_major_minor": "3.12",
+  "third_party_dependencies": [],
+  "scope": "Canonical scientific pipeline, tests and command-line demo. Optional document builders have separate dependencies.",
+  "note": "Actual OS, processor, logical CPU count and peak working set are recorded for every run. No training or GPU requirement."
+}

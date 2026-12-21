@@ -1,0 +1,130 @@
+{
+  "official_run": "experiments/final_20261206T061148Z",
+  "paper_formula_vs_gbm": {
+    "cvssxepss_recall5": 0.3619,
+    "gbm_recall5": 0.5082,
+    "mcnemar_only_gbm": 19,
+    "mcnemar_only_paper": 7,
+    "p_exact": 0.029,
+    "p_holm": 0.1448,
+    "bootstrap_diff_recall5": 0.1439,
+    "bootstrap_diff_ci": [
+      0.0315,
+      0.251
+    ]
+  },
+  "cpe_matcher": {
+    "cves_indexed": 179385,
+    "vulnerable_cpematch_entries": 698538,
+    "boundary_checks": 674935,
+    "boundary_checks_passed": 674924,
+    "queries_per_second": 153
+  },
+  "appendix_cpes": [
+    {
+      "paper_sample": "sample 1",
+      "cpe": "cpe:/a:microsoft:internet_information_services:10.0",
+      "versioned": true,
+      "cves_found_2023_2026": 0,
+      "in_kev": 0,
+      "cve_ids": "",
+      "note": ""
+    },
+    {
+      "paper_sample": "sample 1",
+      "cpe": "cpe:/a:jquery:jquery",
+      "versioned": false,
+      "cves_found_2023_2026": 0,
+      "in_kev": 0,
+      "cve_ids": "",
+      "note": "nonversioned: omitted, same rule as the paper"
+    },
+    {
+      "paper_sample": "sample 1",
+      "cpe": "cpe:/o:microsoft:windows",
+      "versioned": false,
+      "cves_found_2023_2026": 0,
+      "in_kev": 0,
+      "cve_ids": "",
+      "note": "nonversioned: omitted, same rule as the paper"
+    },
+    {
+      "paper_sample": "sample 1",
+      "cpe": "cpe:/a:getbootstrap:bootstrap",
+      "versioned": false,
+      "cves_found_2023_2026": 0,
+      "in_kev": 0,
+      "cve_ids": "",
+      "note": "nonversioned: omitted, same rule as the paper"
+    },
+    {
+      "paper_sample": "sample 1",
+      "cpe": "cpe:/a:microsoft:internet_information_services",
+      "versioned": false,
+      "cves_found_2023_2026": 0,
+      "in_kev": 0,
+      "cve_ids": "",
+      "note": "nonversioned: omitted, same rule as the paper"
+    },
+    {
+      "paper_sample": "sample 2",
+      "cpe": "cpe:/o:microsoft:windows",
+      "versioned": false,
+      "cves_found_2023_2026": 0,
+      "in_kev": 0,
+      "cve_ids": "",
+      "note": "nonversioned: omitted, same rule as the paper"
+    },
+    {
+      "paper_sample": "sample 2",
+      "cpe": "cpe:/a:microsoft:internet_information_services:7.5",
+      "versioned": true,
+      "cves_found_2023_2026": 0,
+      "in_kev": 0,
+      "cve_ids": "",
+      "note": ""
+    },
+    {
+      "paper_sample": "sample 2",
+      "cpe": "cpe:/a:microsoft:internet_information_services",
+      "versioned": false,
+      "cves_found_2023_2026": 0,
+      "in_kev": 0,
+      "cve_ids": "",
+      "note": "nonversioned: omitted, same rule as the paper"
+    }
+  ],
+  "alarm_set": [
+    {
+      "rule": "CVSS>=7",
+      "flagged_frac": 0.4544312415236833,
+      "recall": 0.8667948717948718,
+      "never_kev": 0.9995145804380772,
+      "flagged": 40938.5
+    },
+    {
+      "rule": "CVSS>=9",
+      "flagged_frac": 0.09527548606798014,
+      "recall": 0.5644871794871795,
+      "never_kev": 0.9984866796657368,
+      "flagged": 8600.5
+    },
+    {
+      "rule": "Top 5% (budget)",
+      "flagged_frac": 0.05,
+      "recall": NaN,
+      "never_kev": NaN,
+      "flagged": 4485.0
+    }
+  ],
+  "alarm_set_note": "GBM top 5% recall (official run, macro over test cutoffs) = 0.508",
+  "test_rows_check": 358813,
+  "paper_numbers": {
+    "domains_nonversioned_cpe_dropped": 1232,
+    "domains_only_unknown_cves": 2118,
+    "domains_with_cve_data": 1145,
+    "counties_with_cve_data": 1003,
+    "counties_total": 3143,
+    "cve_coverage_share": 0.32
+  }
+}

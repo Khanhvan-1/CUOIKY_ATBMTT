@@ -1,0 +1,10 @@
+Tiêu chí,Bài báo (Harry và cs. 2025),DT137 cuối kỳ
+Kiểm chứng với khai thác thật,"Không (chỉ đo và vẽ, không có nhãn)",Có: nhãn vào CISA KEV trong 90 ngày; test 92 lượt dương / 54 CVE
+Thời gian,1 lần chụp dữ liệu,"20 mốc cắt hằng tháng, phát lại 1.186.999 sự kiện lịch sử NVD; 17,6% CVE dương có CVSS bị sửa sau mốc"
+Công thức điểm,"mean CVSS × mean EPSS, cố định","CVSS×EPSS là 1 baseline: Recall@5% 0.362; PITRank-GBM 0.508 (McNemar 19/7, p=0.029, Holm=0.145)"
+Nguồn dữ liệu,"Shodan, Censys, NVD, EPSS","NVD + lịch sử NVD, EPSS, KEV, Exploit-DB, Metasploit; ablation: bỏ CVSS 0.402, bỏ EPSS 0.460, bỏ exploit 0.517 (đủ 0.518)"
+Thống kê,"Thống kê mô tả, mean/median","Bootstrap 2.000 lần, McNemar + Holm, ECE/Brier, decision curve, SHAP, 10 seed, 4 tập dữ liệu"
+Ghép CPE → CVE,Qua Shodan; 2.118 domain chỉ có CVE 'Unknown'; NVD API bị giới hạn,Bộ ghép offline trên feed NVD: 179.385 CVE. 698.538 điều kiện; ~153 truy vấn/giây. 0 lần gọi API
+"""High bound"" (báo động thừa)","Thừa nhận, không đo","Đo được: vá mọi CVSS≥7 đánh dấu 45.4% ứng viên, 99.95% trong số đó không vào KEV; recall 0.867 – top 5% của GBM đạt 0.508"
+Tái lập,Dữ liệu Shodan/Censys không công khai đầy đủ,"100% dữ liệu công khai, checksum, 1 lệnh chạy, 4 lần chạy trùng từng byte"
+Phạm vi county / thiết bị thật,"3.095 county, 42.735 thiết bị",Không có (không tái lập được Fig. 21; thay bằng vendor)

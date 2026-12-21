@@ -1,0 +1,10 @@
+# Final-term pipeline (src/final). The midterm pipeline (src/*.py) still needs only the standard library.
+# Versions are the ones used for experiments/final_* (CPython 3.14.5, Windows 11).
+numpy==2.5.3
+pandas==3.0.6
+scikit-learn==1.9.1
+scipy==1.18.1
+matplotlib==3.11.2
+shap==0.54.1
+# Optional, only for transcribing the lecturer's videos (separate venv D:\ATHTTT\GK\.venv-asr, Python 3.11):
+# faster-whisper==1.2.1  ctranslate2==4.9.2  nvidia-cublas-cu12  nvidia-cudnn-cu12==9.*
