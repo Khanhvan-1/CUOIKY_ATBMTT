@@ -156,8 +156,8 @@ python -X utf8 src/final/run_final.py                   # khoảng 7 phút, tạ
 | Nguồn | Link | Số bản ghi |
 |---|---|---|
 | NVD JSON 2.0 feeds 2023–2026 | https://nvd.nist.gov/vuln/data-feeds | 31.520 / 39.384 / 45.311 / 63.170 CVE |
-| NVD CVE Change History API | https://services.nvd.nist.gov/rest/json/cvehistory/2.0 | 1.186.999 sự kiện, 01/2025–11/2026 (241 file) |
-| EPSS | https://www.first.org/epss/data ; https://epss.empiricalsecurity.com | 23 snapshot đầu tháng (7.201.274 dòng) + 2026-06-17 (341.232) |
+| NVD CVE Change History API | https://nvd.nist.gov/developers/vulnerabilities (API `cvehistory/2.0`) | 1.186.999 sự kiện, 01/2025–11/2026 (241 file) |
+| EPSS | https://www.first.org/epss/data ; https://epss.empiricalsecurity.com/epss_scores-2026-06-17.csv.gz | 23 snapshot đầu tháng (7.201.274 dòng) + 2026-06-17 (341.232) |
 | CISA KEV | https://github.com/cisagov/kev-data (trang gốc cisa.gov/known-exploited-vulnerabilities-catalog có thể chặn truy cập từ Việt Nam; mở link GitHub thay thế) | 1.814 CVE (tới 2026-12-04) |
 | Exploit-DB | https://gitlab.com/exploit-database/exploitdb | 47.182 exploit / 27.932 CVE |
 | Metasploit | https://github.com/rapid7/metasploit-framework (db/modules_metadata_base.json) | 7.285 module / 3.228 CVE |

@@ -184,8 +184,8 @@ Nhóm đặc trưng SSVC của CISA-ADP được dựng nhưng **loại khỏi m
 | Nguồn | Link | File / phạm vi | Số bản ghi |
 |---|---|---|---|
 | NVD JSON 2.0 feeds | https://nvd.nist.gov/vuln/data-feeds | 2025 (timestamp 2026-09-25), 2026 (2026-09-24); 2023, 2024 (2026-12-04) | 45.311; 63.170; 31.520; 39.384 CVE |
-| NVD CVE Change History API | https://services.nvd.nist.gov/rest/json/cvehistory/2.0 | 241 trang, 01/01/2025–30/11/2026 | 1.186.999 sự kiện thay đổi |
-| EPSS | https://www.first.org/epss/data<br>https://epss.empiricalsecurity.com | 23 snapshot đầu tháng 2025-01-01…2026-11-01 + 2026-06-17 | 7.201.274 dòng (23 file) + 341.232 |
+| NVD CVE Change History API | https://nvd.nist.gov/developers/vulnerabilities (API `cvehistory/2.0`) | 241 trang, 01/01/2025–30/11/2026 | 1.186.999 sự kiện thay đổi |
+| EPSS | https://www.first.org/epss/data<br>https://epss.empiricalsecurity.com/epss_scores-2026-06-17.csv.gz | 23 snapshot đầu tháng 2025-01-01…2026-11-01 + 2026-06-17 | 7.201.274 dòng (23 file) + 341.232 |
 | CISA KEV | https://github.com/cisagov/kev-data | kev-data, dateAdded mới nhất 2026-12-04 | 1.814 CVE |
 | Exploit-DB | https://gitlab.com/exploit-database/exploitdb | files_exploits.csv | 47.182 exploit; 30.278 có mã CVE; 27.932 CVE |
 | Metasploit | https://github.com/rapid7/metasploit-framework (db/modules_metadata_base.json) | modules_metadata_base.json | 7.285 module; 3.228 CVE có mod_time |
@@ -197,7 +197,7 @@ Nhóm đặc trưng SSVC của CISA-ADP được dựng nhưng **loại khỏi m
 |---|---|---|---|---|---|---|
 | D1 – DT137-PIT (tập chính, baseline) | NVD feeds + NVD History + EPSS + KEV (link ở Bảng 3) | test 2026-06-01…09-01 (4 mốc) | 358.813 | 105.822 | 92 (54) | vào KEV ≤ 90 ngày |
 | D2 – DT137-PIT nhãn 180 ngày | như D1 | 2026-04-01…06-01 (3 mốc) | 207.899 | 75.880 | 64 (41) | vào KEV ≤ 180 ngày |
-| D3 – Bộ dữ liệu giữa kỳ | NVD + EPSS 17/06/2026 (https://epss.empiricalsecurity.com) + KEV | cutoff 17/06/2026 | 68.032 | 68.032 | 24 | vào KEV sau 17/06/2026 |
+| D3 – Bộ dữ liệu giữa kỳ | NVD + EPSS 17/06/2026 (https://epss.empiricalsecurity.com/epss_scores-2026-06-17.csv.gz) + KEV | cutoff 17/06/2026 | 68.032 | 68.032 | 24 | vào KEV sau 17/06/2026 |
 | D4 – CVE cũ 2023–2024 | NVD feeds 2023, 2024 (https://nvd.nist.gov/vuln/data-feeds) + EPSS + KEV | 4 mốc test | 243.770 | 60.944 | 11 (7) | vào KEV ≤ 90 ngày |
 | D5 – Nhãn Exploit-DB | NVD + EPSS + Exploit-DB (https://gitlab.com/exploit-database/exploitdb) | 2026-06-01…08-01 (3 mốc; Exploit-DB hết ở 11/11/2026) | 201.326 | 76.059 | 52 (39) | có exploit công khai đầu tiên ≤ 90 ngày |
 
@@ -945,7 +945,7 @@ Bài làm cũng định lượng được rò rỉ của cách làm giữa kỳ 
 
 [16] M. Pakdaman Naeini, G. Cooper, M. Hauskrecht, "Obtaining Well Calibrated Probabilities Using Bayesian Binning," *Proc. AAAI*, 29(1), 2015. https://doi.org/10.1609/aaai.v29i1.9602
 
-[17] G. W. Brier, "Verification of forecasts expressed in terms of probability," *Monthly Weather Review*, 78(1), pp. 1–3, 1950. https://doi.org/10.1175/1520-0493(1950)078<0001:VOFEIT>2.0.CO;2
+[17] G. W. Brier, "Verification of forecasts expressed in terms of probability," *Monthly Weather Review*, 78(1), pp. 1–3, 1950. https://doi.org/10.1175/1520-0493(1950)078%3C0001:VOFEIT%3E2.0.CO;2
 
 [18] A. J. Vickers, E. B. Elkin, "Decision Curve Analysis: A Novel Method for Evaluating Prediction Models," *Medical Decision Making*, 26(6), pp. 565–574, 2006. https://doi.org/10.1177/0272989X06295361
 
@@ -956,8 +956,8 @@ Bài làm cũng định lượng được rò rỉ của cách làm giữa kỳ 
 **Dữ liệu:**
 
 - [D1] NVD Data Feeds, https://nvd.nist.gov/vuln/data-feeds
-- [D2] NVD CVE Change History API, https://services.nvd.nist.gov/rest/json/cvehistory/2.0
-- [D3] FIRST EPSS, https://www.first.org/epss/data ; https://epss.empiricalsecurity.com
+- [D2] NVD CVE Change History API, https://nvd.nist.gov/developers/vulnerabilities (API `cvehistory/2.0`)
+- [D3] FIRST EPSS, https://www.first.org/epss/data ; https://epss.empiricalsecurity.com/epss_scores-2026-06-17.csv.gz
 - [D4] CISA Known Exploited Vulnerabilities Catalog, https://github.com/cisagov/kev-data
 - [D5] Exploit-DB, https://gitlab.com/exploit-database/exploitdb
 - [D6] Metasploit Framework, https://github.com/rapid7/metasploit-framework

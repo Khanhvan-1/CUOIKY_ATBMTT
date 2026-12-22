@@ -23,8 +23,8 @@ Lệnh chạy lại toàn bộ bước 2–5 (khoảng 7 phút): `python -X utf8
 | Nguồn | Link | Số bản ghi | File trên máy |
 |---|---|---|---|
 | NVD JSON 2.0 feeds | https://nvd.nist.gov/vuln/data-feeds | 2023: 31.520; 2024: 39.384; 2025: 45.311; 2026: 63.170 CVE | `data/nvd/raw/`, `data/extra/nvd/` |
-| NVD CVE Change History API | https://services.nvd.nist.gov/rest/json/cvehistory/2.0 | 1.186.999 sự kiện (241 file, 01/2025–11/2026) | `data/extra/nvd_history/` |
-| EPSS (FIRST) | https://www.first.org/epss/data ; https://epss.empiricalsecurity.com | 23 snapshot đầu tháng (7.201.274 dòng) + ngày 17/06/2026 (341.232 dòng) | `data/epss/`, `data/extra/epss/` |
+| NVD CVE Change History API | https://nvd.nist.gov/developers/vulnerabilities (API `cvehistory/2.0`) | 1.186.999 sự kiện (241 file, 01/2025–11/2026) | `data/extra/nvd_history/` |
+| EPSS (FIRST) | https://www.first.org/epss/data ; https://epss.empiricalsecurity.com/epss_scores-2026-06-17.csv.gz | 23 snapshot đầu tháng (7.201.274 dòng) + ngày 17/06/2026 (341.232 dòng) | `data/epss/`, `data/extra/epss/` |
 | CISA KEV | https://github.com/cisagov/kev-data | 1.814 CVE (dateAdded mới nhất 04/12/2026) | `data/extra/kev-data/` |
 | Exploit-DB | https://gitlab.com/exploit-database/exploitdb | 47.182 exploit, 27.932 CVE | `data/extra/exploitdb/` |
 | Metasploit | https://github.com/rapid7/metasploit-framework | 7.285 module, 3.228 CVE | `data/extra/metasploit/` |
@@ -101,7 +101,7 @@ Lệnh tạo lại chung:
 
 ### Bảng D1–D5 trên slide 14 trang (slide 4: Bảng 1; slide 3: Hình 1; slide 11: Bảng 3)
 - **Thể hiện:** mô hình đã khóa tham số chạy trên 5 tập: D1 (chính), D2 (nhãn 180 ngày), D3 (giữa kỳ), D4 (CVE cũ 2023–2024), D5 (nhãn Exploit-DB).
-- **Link dữ liệu:** NVD https://nvd.nist.gov/vuln/data-feeds ; NVD History https://services.nvd.nist.gov/rest/json/cvehistory/2.0 ; EPSS https://epss.empiricalsecurity.com ; KEV https://github.com/cisagov/kev-data ; Exploit-DB https://gitlab.com/exploit-database/exploitdb ; Metasploit https://github.com/rapid7/metasploit-framework.
+- **Link dữ liệu:** NVD https://nvd.nist.gov/vuln/data-feeds ; NVD History https://nvd.nist.gov/developers/vulnerabilities (API `cvehistory/2.0`) ; EPSS https://www.first.org/epss/data ; KEV https://github.com/cisagov/kev-data ; Exploit-DB https://gitlab.com/exploit-database/exploitdb ; Metasploit https://github.com/rapid7/metasploit-framework.
 - **Số liệu:** D1 358.813 dòng/92 dương; D2 207.899/64; D3 68.032/24; D4 243.770/11; D5 201.326/52. Recall@5% của GBM: 0,508 / 0,342 / 0,667 / 0,333 / 0,317.
 - **Code:** `src/final/cross_dataset.py`. **File:** `experiments/cross_dataset_20261207T072426Z/`. **Lệnh:** `python -X utf8 src/final/cross_dataset.py`.
 - **Nếu thầy hỏi** "mô hình có chỉ tốt trên dữ liệu của em không" **thì trả lời:** "Em khóa mô hình rồi chạy thêm 4 tập khác. Mô hình học (GBM hoặc LR) tốt nhất ở D1, D3, D5; GBM có AP cao nhất ở D2, D3, D5. Với CVE cũ (D4) thì EPSS tốt hơn, em ghi rõ là hạn chế."

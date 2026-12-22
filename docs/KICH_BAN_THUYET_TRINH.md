@@ -102,7 +102,7 @@ Bảng/hình nào lấy ở đâu, xem chi tiết trong **output/Nguon_goc_so_li
 
 | Thầy hỏi | Trả lời ngắn |
 |---|---|
-| Dữ liệu lấy ở đâu, có thật không? | NVD https://nvd.nist.gov/vuln/data-feeds, lịch sử NVD https://services.nvd.nist.gov/rest/json/cvehistory/2.0, EPSS https://epss.empiricalsecurity.com, CISA KEV https://github.com/cisagov/kev-data, Exploit-DB https://gitlab.com/exploit-database/exploitdb, Metasploit https://github.com/rapid7/metasploit-framework. Checksum trong `data/extra/extra_manifest.csv`. |
+| Dữ liệu lấy ở đâu, có thật không? | NVD https://nvd.nist.gov/vuln/data-feeds, lịch sử NVD https://nvd.nist.gov/developers/vulnerabilities (API `cvehistory/2.0`), EPSS https://www.first.org/epss/data, CISA KEV https://github.com/cisagov/kev-data, Exploit-DB https://gitlab.com/exploit-database/exploitdb, Metasploit https://github.com/rapid7/metasploit-framework. Checksum trong `data/extra/extra_manifest.csv`. |
 | 5 tập dữ liệu khác nhau thế nào? | D1 tập chính (KEV 90 ngày); D2 khác thời gian và nhãn 180 ngày; D3 bộ giữa kỳ; D4 CVE cũ 2023–2024, không trùng CVE với D1; D5 nhãn khác: có exploit trên Exploit-DB. Số liệu trong `experiments/cross_dataset_20261207T072426Z/`. |
 | Có chỉnh mô hình cho từng tập không? | Không. Tham số khóa từ validation của D1 (`frozen_params.json`); D1 chạy lại ra đúng y kết quả chính thức. |
 | Số 0,508 lấy ở đâu? | `results/test_metrics.csv`, dòng GBM; trung bình 4 mốc test, khoảng tin cậy từ bootstrap 2.000 lần. |

@@ -7,8 +7,8 @@ Không có dữ liệu nào lấy từ Kaggle hay trang tổng hợp dữ liệu
 | Dữ liệu | Ai cung cấp | Lấy ở đâu (loại nguồn) | Link | Số lượng | Dùng để làm gì |
 |---|---|---|---|---|---|
 | NVD CVE (2023–2026) | NIST, cơ quan tiêu chuẩn của chính phủ Mỹ | Website chính thức, mục Data Feeds | https://nvd.nist.gov/vuln/data-feeds | 31.520 / 39.384 / 45.311 / 63.170 CVE (năm 2023 / 2024 / 2025 / 2026) | Danh sách CVE, ngày công bố, điểm CVSS, CPE |
-| Lịch sử thay đổi NVD | NIST | API chính thức của NVD (REST API 2.0) | https://services.nvd.nist.gov/rest/json/cvehistory/2.0 | 241 lần gọi, khoảng 1,19 triệu bản ghi thay đổi (01/2025–12/2026) | Biết CVSS tại đúng ngày dự đoán (point-in-time), tránh dùng thông tin tương lai |
-| EPSS | FIRST.org (tổ chức quốc tế về ứng cứu sự cố) | Website chính thức của FIRST; file theo ngày nằm trên kho lưu trữ chính thức của EPSS | https://www.first.org/epss/data ; https://epss.empiricalsecurity.com | 23 bản ngày 01 hằng tháng (01/2025–11/2026) + bản 17/06/2026; mỗi bản khoảng 270–340 nghìn CVE | Xác suất một CVE bị khai thác trong 30 ngày tới (đặc trưng) |
+| Lịch sử thay đổi NVD | NIST | API chính thức của NVD (REST API 2.0) | https://nvd.nist.gov/developers/vulnerabilities (API `cvehistory/2.0`) | 241 lần gọi, khoảng 1,19 triệu bản ghi thay đổi (01/2025–12/2026) | Biết CVSS tại đúng ngày dự đoán (point-in-time), tránh dùng thông tin tương lai |
+| EPSS | FIRST.org (tổ chức quốc tế về ứng cứu sự cố) | Website chính thức của FIRST; file theo ngày nằm trên kho lưu trữ chính thức của EPSS | https://www.first.org/epss/data ; https://epss.empiricalsecurity.com/epss_scores-2026-06-17.csv.gz | 23 bản ngày 01 hằng tháng (01/2025–11/2026) + bản 17/06/2026; mỗi bản khoảng 270–340 nghìn CVE | Xác suất một CVE bị khai thác trong 30 ngày tới (đặc trưng) |
 | CISA KEV | CISA, cơ quan an ninh mạng của chính phủ Mỹ | Kho GitHub chính thức của CISA (bản sao của danh mục trên website CISA) | https://github.com/cisagov/kev-data (trang gốc cisa.gov/known-exploited-vulnerabilities-catalog có thể chặn truy cập từ Việt Nam; mở link GitHub thay thế) | 1.814 CVE (bản tải ngày 05/12/2026); giấy phép CC0 | NHÃN: CVE đã bị khai thác thật (vào KEV trong 90/180 ngày) |
 | Exploit-DB | OffSec (công ty làm Kali Linux) | Kho GitLab chính thức của Exploit-DB | https://gitlab.com/exploit-database/exploitdb | 47.182 mã khai thác, trong đó 30.278 có gắn CVE (27.932 CVE khác nhau) | Đặc trưng "đã có mã khai thác công khai" và nhãn của tập D5 |
 | Metasploit | Rapid7 | Kho GitHub chính thức của Metasploit Framework | https://github.com/rapid7/metasploit-framework | 7.285 module, phủ 3.228 CVE | Đặc trưng "đã có module tấn công" |
@@ -20,7 +20,7 @@ Không có dữ liệu nào lấy từ Kaggle hay trang tổng hợp dữ liệu
 | Dữ liệu | Link file (đổi năm hoặc ngày để lấy bản khác) | Nằm ở đâu trong máy |
 |---|---|---|
 | NVD theo năm | https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2023.json.gz | `data/extra/nvd` (2023, 2024), `data/nvd/raw` (2025, 2026) |
-| Lịch sử NVD | https://services.nvd.nist.gov/rest/json/cvehistory/2.0 (tài liệu API: https://nvd.nist.gov/developers/vulnerabilities) | `data/extra/nvd_history` |
+| Lịch sử NVD | https://nvd.nist.gov/developers/vulnerabilities (endpoint API: `services.nvd.nist.gov/rest/json/cvehistory/2.0`) | `data/extra/nvd_history` |
 | EPSS theo ngày | https://epss.empiricalsecurity.com/epss_scores-2026-06-01.csv.gz (bản mới nhất: https://epss.empiricalsecurity.com/epss_scores-current.csv.gz) | `data/extra/epss`, `data/epss/historical` |
 | CISA KEV (CSV) | https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.csv | `data/extra/kev-data`, `data/kev/raw` |
 | Exploit-DB | https://gitlab.com/exploit-database/exploitdb/-/raw/main/files_exploits.csv | `data/extra/exploitdb` |
