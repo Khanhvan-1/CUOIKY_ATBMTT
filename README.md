@@ -35,7 +35,7 @@ python -X utf8 -m unittest discover -s tests -v          # 45 test (18 giữa k�
 python -X utf8 src/final/run_final.py                    # thực nghiệm cuối kỳ, ~7 phút → experiments/final_<UTC>/
 python -X utf8 tools/mo_hinh_lai.py                      # PITRank-Hybrid: chọn tham số trên validation, khóa, chạy test → output/ket_qua_hybrid/
 python -X utf8 tools/kiem_thu_3_tap.py                   # Hybrid trên 3 tập kiểm thử và ablation → output/ket_qua_hybrid/
-python -X utf8 tools/so_lieu_bo_sung.py                  # in các số bổ sung trong báo cáo (từng mốc, top-K, hòa điểm, hiệu chuẩn, seed), ~2 phút
+python -X utf8 tools/so_lieu_bo_sung.py                  # in các số bổ sung trong báo cáo (từng mốc, top-K, hòa điểm, hiệu chuẩn, seed), ~2 đến 10 phút tùy máy
 python -X utf8 tools/ve_hinh_bao_cao.py                  # vẽ lại 24 hình của báo cáo vào bao_cao/hinh, ~1 phút
 python -X utf8 src/run_pipeline.py                       # chỉ chạy pipeline giữa kỳ
 python -B -X utf8 tools/ket_qua.py                       # đối chiếu số liệu bài báo gốc với kết quả DT137
