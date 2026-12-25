@@ -1,0 +1,11 @@
+﻿Đặc trưng,Nhóm âm,Nhóm dương
+CVSS: trung vị [Q1; Q3],"6,8 [5,4; 7,8]","9,3 [7,8; 9,8]"
+EPSS: trung vị [Q1; Q3],"0,0025 [0,0015; 0,0040]","0,0051 [0,0026; 0,0227]"
+Tuổi (ngày): trung vị [Q1; Q3],217 [86; 389],47 [15; 133]
+CVSS/10 × EPSS: trung vị [Q1; Q3],"0,0015 [0,0008; 0,0029]","0,0044 [0,0021; 0,0200]"
+Tấn công qua mạng (AV:N),"73,6%","82,6%"
+Độ khó thấp (AC:L),"88,9%","96,7%"
+Không cần quyền trước (PR:N),"49,3%","73,9%"
+Không cần người dùng thao tác (UI:N),"71,8%","93,5%"
+Có mã Exploit-DB trước T,"2,4%","4,3%"
+Có module Metasploit trước T,"0,4%","2,2%"

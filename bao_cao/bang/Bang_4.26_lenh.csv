@@ -1,0 +1,7 @@
+﻿Lệnh,Việc làm,Thời gian
+python -X utf8 -m unittest discover -s tests -v,Chạy 45 unit test,10 giây
+python -X utf8 src/final/run_final.py,"Dựng dữ liệu, huấn luyện, đánh giá",402 giây
+python -X utf8 tools/mo_hinh_lai.py,"Chọn tham số, đánh giá Hybrid",vài phút
+python -X utf8 tools/kiem_thu_3_tap.py,Kiểm thử ba tập và ablation,vài phút
+python -X utf8 src/final/cross_dataset.py,PITRank-GBM trên các tập khác,368 giây
+python -X utf8 src/final/paper_compare.py,"So sánh với bài báo, kiểm tra bộ ghép CPE",~5 phút

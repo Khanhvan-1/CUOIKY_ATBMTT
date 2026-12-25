@@ -1,0 +1,7 @@
+﻿Tín hiệu,Ai công bố,Trả lời câu hỏi,Cập nhật,Vai trò
+CVSS,"CNA, NVD",Lỗ hổng nặng cỡ nào về kỹ thuật,Khi CVE được sửa,Đặc trưng và baseline
+EPSS,FIRST,Xác suất bị khai thác trong 30 ngày,Hằng ngày,Đặc trưng và baseline
+CISA KEV,CISA,Đã bị khai thác thật chưa,Khi có bằng chứng,Nhãn
+Exploit-DB,OffSec,Đã có mã khai thác công khai chưa,Khi có mã mới,Đặc trưng
+Metasploit,Rapid7,Đã có module tấn công chưa,Khi có module mới,Đặc trưng
+Lịch sử NVD,NIST,"Ngày T, thông tin CVE là gì",Mỗi lần NVD sửa,Dựng lại dữ liệu tại T

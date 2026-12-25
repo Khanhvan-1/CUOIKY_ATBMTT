@@ -1,0 +1,11 @@
+﻿#,Công trình,"Dữ liệu, phương pháp",Kết quả chính,Hạn chế đối với bài toán
+[1],"Harry và cs., J. Cybersecurity 2025",42.735 thiết bị của 3.095 county; rủi ro = trung bình CVSS × trung bình EPSS,Lần đầu đo bề mặt tấn công quy mô cả nước; mật độ CVE không tương quan với khả năng bị khai thác,Không kiểm chứng điểm bằng nhãn khai thác
+[2],"Jacobs và cs., DTRAP 2021",Dữ liệu khai thác thật; hồi quy logistic (EPSS),"ROC AUC = 0,838 khi dự đoán khai thác trong 12 tháng",AUC không cho biết hiệu quả ở ngân sách nhỏ
+[3],"Jacobs và cs., EuroS&PW 2023","EPSS v3, học máy",Cải thiện 82% so với bản trước khi phân biệt lỗ hổng bị khai thác,Không tự huấn luyện lại được
+[4],"Jacobs và cs., J. Cybersecurity 2020","Học máy, so sánh chiến lược vá",Mô hình cân bằng độ phủ và hiệu quả tốt hơn luật đơn giản,Nhãn không công khai
+[5],"Bozorgi và cs., KDD 2010",Văn bản và thông tin công khai của lỗ hổng,Học máy chính xác hơn nhiều so với heuristic,"Nhãn ""có exploit"", dữ liệu cũ"
+[6],"Allodi, Massacci, TISSEC 2014",Nghiên cứu case-control,Vá chỉ vì CVSS cao tương đương chọn ngẫu nhiên,Không xây mô hình xếp hạng
+[7],"Spring và cs., IEEE S&P 2021",Phân tích đặc tả CVSS,Công thức CVSS chưa được biện minh,Không có thực nghiệm
+[8],"Chen và cs., KDD 2019","Twitter và NVD, đồ thị",49% khai thác xảy ra trước khi có điểm CVSS,Phụ thuộc mạng xã hội
+[9],"Wang, Xu, IEEE Access 2026","5 mốc, CVSS v3 do NVD chấm, nhãn KEV 90 ngày",Mô hình kết hợp không hơn EPSS ổn định,"Ít mốc, thiếu bằng chứng exploit"
+[10],"Kaufman và cs., TKDD 2012",Lý thuyết rò rỉ dữ liệu,Tránh rò rỉ bằng cách tách lúc học và lúc dự đoán,"Tổng quát, không riêng an ninh"

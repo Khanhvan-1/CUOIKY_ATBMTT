@@ -1,0 +1,6 @@
+﻿Cách chọn,CVE bị đánh dấu,Recall
+Vá mọi CVE có CVSS ≥ 7,"45,4%","0,867"
+Vá mọi CVE có CVSS ≥ 9,"9,5%","0,564"
+"PITRank-Hybrid, 10% đầu",10%,"0,629"
+"PITRank-Hybrid, 5% đầu",5%,"0,524"
+"CVSS×EPSS (bài báo), 5% đầu",5%,"0,362"

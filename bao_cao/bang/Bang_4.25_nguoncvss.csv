@@ -1,0 +1,5 @@
+﻿Cách lấy CVSS,Recall@5%,Khoảng do hòa điểm,Recall@10%,AP
+"Đúng thời điểm, mọi nguồn (cách của đề tài)","0,408","0,204 – 0,434","0,574","0,007"
+Bản NVD tải muộn (có rò rỉ),"0,464","0,408 – 0,464","0,639","0,008"
+"Đúng thời điểm, chỉ vector do NVD chấm","0,097","0,097 – 0,097","0,174","0,001"
+"Đúng thời điểm, bỏ CVSS 4.0, chỉ dùng 3.x","0,414","0,318 – 0,414","0,537","0,010"

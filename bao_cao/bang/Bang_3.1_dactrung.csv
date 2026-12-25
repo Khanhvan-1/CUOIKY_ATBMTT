@@ -1,0 +1,13 @@
+﻿Nhóm,Đặc trưng,Ý nghĩa,Ví dụ thật
+CVSS,cvss,Điểm CVSS tại T,"9,8"
+CVSS,has_cvss; cvss_v4,Đã có điểm; điểm là phiên bản 4.0,1; 0
+CVSS,av_network; ac_low,Tấn công qua mạng; độ khó thấp,1; 1
+CVSS,pr_none; ui_none,Không cần quyền; không cần người dùng thao tác,1; 1
+CVSS,cvss_nvd_source,Vector do NVD chấm,0
+EPSS,epss; epss_pct,Xác suất và vị trí phần trăm ngày T,"0,00041; 0,12884"
+EPSS,epss_delta,Thay đổi so với tháng trước,0
+Khai thác,edb_before; msf_before,Số mã Exploit-DB; số module Metasploit trước T,0; 0
+Khai thác,exploit_ref,"NVD có tham chiếu gắn nhãn ""Exploit""",0
+Chung,age_days,Tuổi CVE tính đến T (ngày),"3,114"
+Chung,n_refs; nvd_analyzed,Số tham chiếu; NVD đã phân tích,1; 0
+Bài báo,paper_score,CVSS/10 × EPSS,"0,000402"

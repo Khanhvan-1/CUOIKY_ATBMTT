@@ -1,0 +1,7 @@
+﻿Tiêu chí,Bài báo [1],DT137
+Kiểm chứng với khai thác thật,Không có nhãn,"Nhãn CISA KEV, 92 lượt dương, 54 CVE"
+Thời gian,Một lần chụp,20 mốc cắt hằng tháng
+Cách chấm,CVSS × EPSS cố định,"Học từ 18 đặc trưng, có cả điểm bài báo"
+Thống kê,"Trung bình, trung vị","Bootstrap, McNemar, Holm, ECE, SHAP"
+Ghép CPE sang CVE,"Qua Shodan, bị giới hạn API","Offline trên feed NVD, khoảng 153 truy vấn mỗi giây"
+Thiết bị thật,"42.735 thiết bị, 3.095 county",Không có

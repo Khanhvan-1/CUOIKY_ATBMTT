@@ -1,0 +1,6 @@
+﻿TT,Hạn chế trong bài báo,Tác động,Giải pháp trong DT137
+1,Công thức CVSS × EPSS chưa được kiểm chứng với khai thác thật,Không biết CVE điểm cao có thật sự bị tấn công không,"Gán nhãn từ CISA KEV trong 90 ngày, đo Recall@5% của công thức trên 92 lượt dương"
+2,Chỉ chụp dữ liệu một lần,"Không thấy thay đổi theo thời gian, dễ dùng nhầm thông tin về sau","20 mốc cắt hằng tháng, phát lại 1.186.999 sự kiện lịch sử NVD"
+3,Độ phủ CVE chỉ 1.003/3.095 county do CPE thiếu phiên bản và API NVD giới hạn số lần gọi,Bỏ sót nhiều thiết bị,"Bộ ghép CPE sang CVE chạy offline trên feed NVD: 179.385 CVE, 698.538 điều kiện CPE"
+4,"Kết quả là cận trên, không đo báo động thừa",Danh sách cần vá quá dài,Đo tỉ lệ bị đánh dấu và recall theo từng cách chọn (mục 4.7)
+5,Không có khoảng tin cậy hay kiểm định,Không biết chênh lệch có đáng tin không,"Bootstrap 2.000 lần, McNemar, hiệu chỉnh Holm"

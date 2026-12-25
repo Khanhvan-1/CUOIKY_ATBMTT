@@ -1,0 +1,8 @@
+﻿Tiêu chí,Giữa kỳ,Cuối kỳ
+Số mốc cắt,1 (17/06/2026),20 mốc hằng tháng và 1 mốc tái tạo giữa kỳ
+Nguồn CVSS,"Bản NVD tải 09/2026, có rò rỉ","Phát lại 1.186.999 sự kiện, đúng tại mốc"
+Lượt dương,24,"86 train, 75 validation, 92 test"
+Cách chấm,Công thức 70:30 đặt tay,"PITRank-Hybrid và 7 baseline, tham số chọn trên validation"
+Thống kê,Khoảng Wilson,"Bootstrap, McNemar, Holm, hòa điểm, hiệu chuẩn, SHAP"
+Tập đánh giá,1,"3 tập cho Hybrid, thêm 2 tập khó cho PITRank-GBM"
+Unit test,18,45

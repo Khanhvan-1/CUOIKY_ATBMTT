@@ -1,0 +1,8 @@
+﻿Nguồn,Link,Phạm vi,Số bản ghi
+NVD JSON 2.0,https://nvd.nist.gov/vuln/data-feeds,"Feed năm 2023, 2024, 2025, 2026",31.520; 39.384; 45.311; 63.170 CVE
+Lịch sử NVD,https://nvd.nist.gov/developers/vulnerabilities,01/01/2025 đến 30/11/2026,"1.186.999 sự kiện, 241 trang"
+EPSS,https://www.first.org/epss/data,"Ngày 01 mỗi tháng, 01/2025 đến 11/2026, thêm 17/06/2026",7.201.274 dòng (23 file) và 341.232 dòng
+CISA KEV,https://github.com/cisagov/kev-data,Đến 04/12/2026,1.814 CVE
+Exploit-DB,https://gitlab.com/exploit-database/exploitdb,files_exploits.csv,"47.182 mã khai thác, 27.932 CVE"
+Metasploit,https://github.com/rapid7/metasploit-framework,modules_metadata_base.json,"7.285 module, 3.228 CVE"
+Bộ giữa kỳ,Thư mục experiments/final_run trong repo,Mốc 17/06/2026,"68.032 CVE, 24 dương"

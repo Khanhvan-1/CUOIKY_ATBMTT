@@ -1,5 +1,13 @@
 # DT137 - Ưu tiên CVE bằng CVSS, EPSS và CISA KEV
 
+Sinh viên: Nguyễn Hưng Văn Khánh, MSSV 1150080021, lớp 11_ĐH_THMT. Môn An toàn và bảo mật hệ thống thông tin. GVHD: ThS. Phạm Trọng Huynh.
+
+**Giới thiệu.** Mỗi tháng có hàng nghìn CVE mới nhưng chỉ đủ người vá một phần nhỏ. Đề tài dựng lại dữ liệu NVD, EPSS, Exploit-DB và Metasploit đúng tại từng mốc thời gian, kiểm chứng công thức CVSS × EPSS của bài báo nền (Harry và cộng sự, 2025, https://doi.org/10.1093/cybsec/tyae032) bằng nhãn CISA KEV, rồi xây mô hình xếp hạng PITRank-Hybrid. Ở ngân sách vá 5%, mô hình phát hiện 48/92 lượt CVE sắp vào KEV, công thức của bài báo phát hiện 35/92.
+
+**Hình và bảng của báo cáo** nằm trong [bao_cao/hinh](bao_cao/hinh) (24 hình, SVG và PNG) và [bao_cao/bang](bao_cao/bang) (40 bảng CSV), đặt tên theo số hình và số bảng trong báo cáo.
+
+## Phần giữa kỳ
+
 Bài thực nghiệm hồi cứu so sánh ranking CVE trên snapshot NVD 2025-2026, EPSS ngày 17/06/2026 và KEV được ghi nhận đến 24/09/2026. Bản hoàn thiện dùng một luồng chính, lưu mọi cấu hình và kết quả từng seed.
 
 **Giới hạn cần đọc:** CVSS lấy từ snapshot NVD sau cutoff. Bản chạy tái lập được không đồng nghĩa đã chứng minh hết rò rỉ thời gian. Xem `docs/PROTOCOL.md` và phần giới hạn trong báo cáo.
@@ -19,25 +27,23 @@ python -m pip install -r requirements-final.txt
 
 ## Cách chạy (mọi thứ chạy bằng lệnh, không có file .cmd/.ps1)
 
-Mở PowerShell tại thư mục `D:\ATHTTT\GK\DT137`:
+Mở PowerShell tại thư mục gốc của repo:
 
 ```powershell
 python -m pip install -r requirements-final.txt          # một lần, cho phần cuối kỳ
 python -X utf8 -m unittest discover -s tests -v          # 45 test (18 giữa kỳ + 20 cuối kỳ + 7 bộ ghép CPE)
 python -X utf8 src/final/run_final.py                    # thực nghiệm cuối kỳ, ~7 phút → experiments/final_<UTC>/
+python -X utf8 tools/mo_hinh_lai.py                      # PITRank-Hybrid: chọn tham số trên validation, khóa, chạy test → output/ket_qua_hybrid/
+python -X utf8 tools/kiem_thu_3_tap.py                   # Hybrid trên 3 tập kiểm thử và ablation → output/ket_qua_hybrid/
+python -X utf8 tools/so_lieu_bo_sung.py                  # in các số bổ sung trong báo cáo (từng mốc, top-K, hòa điểm, hiệu chuẩn, seed), ~2 phút
+python -X utf8 tools/ve_hinh_bao_cao.py                  # vẽ lại 24 hình của báo cáo vào bao_cao/hinh, ~1 phút
 python -X utf8 src/run_pipeline.py                       # chỉ chạy pipeline giữa kỳ
 python -B -X utf8 tools/ket_qua.py                       # đối chiếu số liệu bài báo gốc với kết quả DT137
-python -X utf8 tools/show_ket_qua.py                    # in nhanh (<1 giây) mọi số trên slide 7 phút, kèm file nguồn
+python -X utf8 tools/show_ket_qua.py                    # in nhanh (<1 giây) các số chính, kèm file nguồn
 python -X utf8 tools/export_vector_figures.py          # vẽ lại 15 hình dạng vector SVG + PDF vào output/figures_vector (không chạy lại thực nghiệm)
-python -X utf8 tools/build_final_pdf.py                  # xuất lại output/Bao_cao_cuoi_ky_DT137.pdf
-python -X utf8 tools/build_final_docx.py                 # xuất lại output/Bao_cao_cuoi_ky_DT137.docx (cần Microsoft Word)
-python -X utf8 tools/build_final_slides.py               # tạo lại bộ 14 slide gốc (GHI ĐÈ output/Slide_cuoi_ky_DT137.pptx, mất các chỗ sửa tay; không cần chạy)
 python -X utf8 src/final/paper_compare.py               # so sánh với bài báo gốc + bộ ghép CPE→CVE (~5 phút) → experiments/paper_comparison_<UTC>/
 python -X utf8 src/final/cross_dataset.py               # chạy mô hình đã khóa trên 5 tập D1–D5 (~vài phút) → experiments/cross_dataset_<UTC>/
 python -X utf8 tools/kiem_tra_so_lieu.py                # in mọi con số chính kèm file nguồn (chuẩn bị vấn đáp)
-python -X utf8 tools/build_nguon_goc_docx.py             # xuất lại output/Nguon_goc_so_lieu.docx từ docs/NGUON_GOC_SO_LIEU.md
-python -X utf8 tools/build_nguon_goc_docx.py --kich-ban  # xuất lại output/Kich_ban_thuyet_trinh.docx từ docs/KICH_BAN_THUYET_TRINH.md
-python -X utf8 tools/build_nguon_goc_docx.py --nguon-du-lieu  # xuất lại output/Nguon_du_lieu_va_link.docx (nguồn dữ liệu + link tải) từ docs/NGUON_DU_LIEU.md
 ```
 
 ## Mở bài và kết quả
@@ -79,8 +85,10 @@ tests/
 data/               chỉ giữ bốn nguồn gốc đang sử dụng
 experiments/final_run/   kết quả được dùng trong báo cáo
 docs/               giao thức, threat model, nguồn dữ liệu, kịch bản demo
-output/             báo cáo và slide
-tools/              mã xuất tài liệu, không thuộc pipeline khoa học
+bao_cao/hinh/       24 hình và sơ đồ trong báo cáo (SVG, PNG)
+bao_cao/bang/       40 bảng số liệu trong báo cáo (CSV)
+output/             kết quả PITRank-Hybrid và hình vector
+tools/              tải dữ liệu, mô hình Hybrid, vẽ hình, in số liệu
 archive/            bản nén dự phòng các file đã dọn
 ```
 
@@ -113,20 +121,6 @@ Các seed chỉ thay đổi phá hòa, không phải ba tập dữ liệu độc
 
 Phép cộng dùng EPSS percentile. Biến thể `CVSS_X_EPSS` dùng EPSS probability. `CVSS_EPSS_625_375` giữ tỉ lệ 5:3 để ablation phần thưởng KEV. Xem `docs/PROTOCOL.md` để hiểu cách áp dụng kiểm định và các giả định.
 
-## Xuất lại tài liệu
-
-Không cần xuất lại để chạy thực nghiệm. PDF và PowerPoint đã được xuất sẵn. Trình tạo PDF cần `reportlab` và `pypdf`, cùng font Arial trên Windows; các phiên bản tạo tài liệu được ghi trong `tools/requirements-report.txt`. Chạy `python -X utf8 tools/build_report.py` sau khi có `experiments/final_run`.
-
-Trình tạo PowerPoint `tools/build_slides.mjs` dùng bộ `@oai/artifact-tool` của Codex và bộ kiểm tra đi kèm. Đường dẫn runtime trong script thuộc máy đã tạo bài; muốn xuất lại trên máy khác cần điều chỉnh chúng. Đây không phải dependency của pipeline khoa học.
-
-Thư mục liên kết `tools/node_modules` phục vụ xuất slide đã được dọn. Khi cần xuất lại, phải cung cấp `@oai/artifact-tool` từ runtime Codex cho trình tạo slide. Biên bản kiểm tra bộ bài cuối nằm trong `docs/VALIDATION.md`.
-
-Sửa file Markdown báo cáo không tự đổi PDF; nội dung PDF được sinh từ `tools/build_report.py` và CSV. Khi sửa số liệu, phải chạy lại thực nghiệm rồi tạo lại báo cáo, không sửa tay bảng kết quả trong PDF.
-
-## Những việc người nộp cần xác nhận
-
-Bổ sung tên, MSSV, lớp, giảng viên nếu mẫu môn học yêu cầu. Kiểm tra slide hay video theo quy định giảng viên; có slide và kịch bản, chưa có video ghi hình. Ngày tải gốc, commit snapshot KEV và điều khoản phân phối lại NVD/EPSS chưa được xác minh đầy đủ; các chỗ này được ghi rõ thay vì bịa thông tin. Không cần quét hoặc tấn công hệ thống thật để hoàn thành demo.
-
 ## Dọn file và phục hồi
 
 24 script thử nghiệm/kiểm tra cũ, các bảng trung gian, hình cũ và hai snapshot EPSS ngoài luồng chính nằm trong `archive/legacy_before_cleanup.zip`. Bản nén giữ đường dẫn tương đối và manifest gốc. `archive/cleanup_manifest.json` liệt kê file đã dọn. Muốn xem lại, giải nén vào thư mục riêng; không ghi đè pipeline mới.
@@ -137,7 +131,6 @@ Bổ sung tên, MSSV, lớp, giảng viên nếu mẫu môn học yêu cầu. Ki
 
 Phần giữa kỳ ở trên giữ nguyên: `src/*.py`, `tests/test_core.py`, `experiments/final_run/`. README gốc được sao lưu ở `archive/midterm_snapshot/README.md`. Mã cuối kỳ nằm riêng trong `src/final/`.
 
-- Yêu cầu của thầy (chép lời từ video): `../yeu_cau_video/yeu_cau_tong_hop.md`
 - Báo cáo nháp: `docs/FINAL_REPORT_DRAFT.md`
 - Bản chạy chính: `experiments/final_20261206T061148Z/`. Ba lần chạy trước đó (05/12/2026) cho bảng kết quả trùng từng byte; đã xoá để gọn thư mục, có thể tái lập bằng lệnh `python -X utf8 src/final/run_final.py`.
 
@@ -196,6 +189,8 @@ tests/test_final.py      20 test mới
 
 | Chính sách | Recall@5% [KTC 95%] | AP |
 |---|---|---|
+| **PITRank-Hybrid** (`tools/mo_hinh_lai.py`) | **0,524** [0,419; 0,623] | 0,015 |
+| CVSS × EPSS (bài báo) | 0,362 [0,270; 0,466] | 0,006 |
 | PITRank-GBM | 0,508 [0,406; 0,607] | 0,012 |
 | Hồi quy logistic | 0,479 [0,383; 0,580] | 0,020 |
 | CVSS (point-in-time) | 0,408 [0,309; 0,512] | 0,007 |

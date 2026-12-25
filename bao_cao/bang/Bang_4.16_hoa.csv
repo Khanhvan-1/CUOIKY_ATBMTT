@@ -1,0 +1,8 @@
+﻿Cách chấm,Recall@5% thấp nhất,Recall@5% cao nhất,Số CVE cùng điểm tại biên
+PITRank-Hybrid,"0,524","0,524",1
+Hồi quy logistic,"0,479","0,479",1
+CVSS×EPSS (bài báo),"0,362","0,362",2
+EPSS,"0,323","0,323",10
+CVSS,"0,204","0,434",3.794
+CVSS bản tải muộn,"0,408","0,464",1.293
+Luật tầng,"0,199","0,867",40.299
