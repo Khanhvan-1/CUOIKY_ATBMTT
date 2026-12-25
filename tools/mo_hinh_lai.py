@@ -112,8 +112,8 @@ def main():
         out_ = []
         for g, s in zip(te, test_scores[n]):
             y = g["y"].to_numpy()
-            r = M.positive_ranks(s, y, M.tie_keys(g["cve"].to_numpy(), tie))
-            out_ += list(r < M.budget_k(len(y), 0.05))
+            # hits_at_budget giữ đúng thứ tự CVE; positive_ranks trả hạng đã sắp xếp nên không ghép cặp được
+            out_ += list(M.hits_at_budget(s, y, g["cve"].to_numpy(), 0.05, tie))
         return np.array(out_)
 
     h = {n: hits(n) for n in names}

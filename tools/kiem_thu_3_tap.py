@@ -73,8 +73,8 @@ def main():
             y = g["y"].to_numpy()
             m = M.evaluate_scores(s, y, g["cve"].to_numpy(), [budget], [], tie)
             R.append(m[f"recall@{budget:.0%}"]); A.append(m["ap"]); U.append(roc_auc_score(y, s))
-            r = M.positive_ranks(s, y, M.tie_keys(g["cve"].to_numpy(), tie))
-            hits += list(r < M.budget_k(len(y), budget))
+            # hits_at_budget giữ đúng thứ tự CVE; positive_ranks trả hạng đã sắp xếp nên không ghép cặp được
+            hits += list(M.hits_at_budget(s, y, g["cve"].to_numpy(), budget, tie))
         return float(np.mean(R)), float(np.mean(A)), float(np.mean(U)), np.array(hits)
 
     info, rows, mc = [], [], []

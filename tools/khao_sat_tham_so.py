@@ -82,8 +82,8 @@ def main():
         for g in va:
             sc = np.mean([E.predict(m, g, feats, rate) for m in ms], axis=0)
             y = g["y"].to_numpy()
-            r = M.positive_ranks(sc, y, M.tie_keys(g["cve"].to_numpy(), cfg["tie_break_seed"]))
-            out += list(r < M.budget_k(len(y), cfg["primary_budget"]))
+            # hits_at_budget giữ đúng thứ tự CVE; positive_ranks trả hạng đã sắp xếp nên không ghép cặp được
+            out += list(M.hits_at_budget(sc, y, g["cve"].to_numpy(), cfg["primary_budget"], cfg["tie_break_seed"]))
         return np.array(out)
 
     cur = hits(base_hp, base_rate)
