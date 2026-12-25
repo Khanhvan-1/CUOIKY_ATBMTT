@@ -5,3 +5,9 @@ __pycache__/
 *.tmp
 tools/node_modules/
 tools/.build/
+*.docx
+*.doc
+*.pdf
+*.pptx
+*.ppt
+~$*
