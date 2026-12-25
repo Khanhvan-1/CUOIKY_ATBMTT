@@ -20,7 +20,7 @@ import metrics_final as M   # noqa: E402
 RUN = os.path.join(ROOT, 'experiments', 'final_20261206T061148Z')
 KQ = os.path.join(ROOT, 'output', 'ket_qua_hybrid') + os.sep
 OUT = os.path.join(ROOT, 'bao_cao', 'hinh')
-TEN = {'nam': '0.1', 'quytrinh': '1.1', 'ranhgioi': '2.1', 'luong': '2.2', 'cuaso': '2.3', 'vidu': '2.4', 'moc': '2.5', 'lech': '2.6', 'eda': '2.7', 'sodo': '3.1', 'thamso': '3.2', 'giaothuc': '3.3', 'ketqua': '4.1', 'ngansach': '4.2', 'gain': '4.3', 'hang': '4.4', 'chenh': '4.5', 'batap': '4.6', 'ablation': '4.7', 'shap': '4.8', 'theomoc': '4.9', 'seed': '4.10', 'tincay': '4.11', 'rori': '4.12'}
+TEN = {'nam': '1.1', 'quytrinh': '1.2', 'ranhgioi': '2.1', 'luong': '2.2', 'cuaso': '2.3', 'vidu': '2.4', 'moc': '2.5', 'lech': '2.6', 'eda': '2.7', 'sodo': '3.1', 'thamso': '3.2', 'giaothuc': '3.3', 'ketqua': '4.1', 'ngansach': '4.2', 'gain': '4.3', 'hang': '4.4', 'chenh': '4.5', 'batap': '4.6', 'ablation': '4.7', 'shap': '4.8', 'theomoc': '4.9', 'seed': '4.10', 'tincay': '4.11', 'rori': '4.12'}
 
 
 def chuan_bi():

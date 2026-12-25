@@ -1,4 +1,4 @@
-﻿Nhóm,Đặc trưng,Ý nghĩa,Ví dụ thật
+﻿Nhóm,Đặc trưng,Ý nghĩa,Giá trị
 CVSS,cvss,Điểm CVSS tại T,"9,8"
 CVSS,has_cvss; cvss_v4,Đã có điểm; điểm là phiên bản 4.0,1; 0
 CVSS,av_network; ac_low,Tấn công qua mạng; độ khó thấp,1; 1
