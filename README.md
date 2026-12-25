@@ -14,7 +14,7 @@ Bài thực nghiệm hồi cứu so sánh ranking CVE trên snapshot NVD 2025-20
 
 ## Cài đặt
 
-- Python 3.12 (đã kiểm chứng với CPython 3.12.14).
+- Phần giữa kỳ đã kiểm chứng với CPython 3.12.14; phần cuối kỳ (PITRank-Hybrid và các bảng trong báo cáo) chạy bằng CPython 3.14.5, thư viện theo `requirements-final.txt`.
 - Chạy `git lfs install` **trước khi clone**, vì hai file NVD `data/nvd/raw/nvdcve-2.0-2025.json` và `nvdcve-2.0-2026.json` lưu bằng Git LFS.
 - Sau khi clone: `python -m pip install -r requirements-final.txt`.
 
